@@ -3221,18 +3221,19 @@ function module.CreateWarningYesOrNo(Title,Icon,Text,OnClosed,OnAccept,ExtraConf
 	
 	App.Janitor:AddConnection(
 		ClonUI.Decline.MouseButton1Up:Connect(function()
-			App:Destroy()
+			-- La respuesta va antes de cerrar: Wait() se reanuda en cuanto se destruye la ventana.
 			if OnClosed then
-				OnClosed()
+				task.spawn(OnClosed)
 			end
+			App:Destroy()
 		end),nil,{Destruir = true}
 	)
 	App.Janitor:AddConnection(
 		ClonUI.Accept.MouseButton1Up:Connect(function()
-			App:Destroy()
 			if OnAccept then
-				OnAccept()
+				task.spawn(OnAccept)
 			end
+			App:Destroy()
 		end),nil,{Destruir = true}
 	)
 	App.UI.Size = UDim2.new(0, 350, 0, 200)
@@ -3275,10 +3276,10 @@ function module.CreateOkWarn(Title,Icon,Text,OnOk,ExtraConfigs:CreateOkWarnConfi
 	ClonUI.Ok.Text = ExtraConfigs.OkButtonText or ClonUI.Ok.Text
 	App.Janitor:AddConnection(
 		ClonUI.Ok.MouseButton1Up:Connect(function()
-			App:Destroy()
 			if OnOk then
-				OnOk()
+				task.spawn(OnOk)
 			end
+			App:Destroy()
 		end),nil,{Destruir = true}
 	)
 	App.UI.Size = UDim2.new(0, 250, 0, 150)
