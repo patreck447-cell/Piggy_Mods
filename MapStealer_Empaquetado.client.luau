@@ -12058,7 +12058,7 @@ for _, child in packed__.scripts do
 	end
 end
 print("Iniciando script principal...")
-while true do
+while time() < 1 do
 	task.wait(0.1)
 end
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
