@@ -1,5 +1,7 @@
 --!nocheck
 -- Reconstruye los descendientes antes de ejecutar el código incorporado.
+-- Algunos entornos no definen script: se crea uno para colgar sus hijos.
+local script = script or Instance.new("LocalScript")
 local packed__ = {root = script, instances = {script}, ids = {}, modules = {}, scripts = {}, results = {}, loading = {}}
 packed__.nativeRequire = require
 
