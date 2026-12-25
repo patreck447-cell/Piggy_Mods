@@ -82,104 +82,104 @@ local require = packed__.require
 print("Inicializando script...")
 print("Iniciando instancias...")
 task.wait()
-packed__.instances[2] = Instance.new("Folder")
-packed__.instances[3] = Instance.new("Frame")
-packed__.instances[4] = Instance.new("TextButton")
-packed__.instances[5] = Instance.new("TextButton")
-packed__.instances[6] = Instance.new("TextButton")
-packed__.instances[7] = Instance.new("TextButton")
-packed__.instances[8] = Instance.new("TextButton")
-packed__.instances[9] = Instance.new("TextButton")
-packed__.instances[10] = Instance.new("Frame")
-packed__.instances[11] = Instance.new("TextLabel")
-packed__.instances[12] = Instance.new("TextButton")
-packed__.instances[13] = Instance.new("Frame")
-packed__.instances[14] = Instance.new("TextLabel")
-packed__.instances[15] = Instance.new("Frame")
-packed__.instances[16] = Instance.new("TextLabel")
-packed__.instances[17] = Instance.new("ScreenGui")
-packed__.instances[18] = Instance.new("TextButton")
+packed__.instances[2] = Instance.new("ScreenGui")
+packed__.instances[3] = Instance.new("TextButton")
+packed__.instances[4] = Instance.new("UICorner")
+packed__.instances[5] = Instance.new("ImageLabel")
+packed__.instances[6] = Instance.new("Folder")
+packed__.instances[7] = Instance.new("ModuleScript")
+packed__.instances[8] = Instance.new("ScreenGui")
+packed__.instances[9] = Instance.new("ImageButton")
+packed__.instances[10] = Instance.new("UICorner")
+packed__.instances[11] = Instance.new("Frame")
+packed__.instances[12] = Instance.new("UIPadding")
+packed__.instances[13] = Instance.new("ImageButton")
+packed__.instances[14] = Instance.new("UICorner")
+packed__.instances[15] = Instance.new("UIListLayout")
+packed__.instances[16] = Instance.new("Frame")
+packed__.instances[17] = Instance.new("UIListLayout")
+packed__.instances[18] = Instance.new("TextLabel")
 packed__.instances[19] = Instance.new("UICorner")
 packed__.instances[20] = Instance.new("ImageLabel")
-packed__.instances[21] = Instance.new("Folder")
-packed__.instances[22] = Instance.new("ModuleScript")
-packed__.instances[23] = Instance.new("ScreenGui")
+packed__.instances[21] = Instance.new("UIAspectRatioConstraint")
+packed__.instances[22] = Instance.new("Frame")
+packed__.instances[23] = Instance.new("UIListLayout")
 packed__.instances[24] = Instance.new("ImageButton")
 packed__.instances[25] = Instance.new("UICorner")
-packed__.instances[26] = Instance.new("Frame")
-packed__.instances[27] = Instance.new("UIPadding")
-packed__.instances[28] = Instance.new("ImageButton")
-packed__.instances[29] = Instance.new("UICorner")
-packed__.instances[30] = Instance.new("UIListLayout")
-packed__.instances[31] = Instance.new("Frame")
+packed__.instances[26] = Instance.new("ImageLabel")
+packed__.instances[27] = Instance.new("UIAspectRatioConstraint")
+packed__.instances[28] = Instance.new("UIPadding")
+packed__.instances[29] = Instance.new("Frame")
+packed__.instances[30] = Instance.new("UICorner")
+packed__.instances[31] = Instance.new("ScrollingFrame")
 packed__.instances[32] = Instance.new("UIListLayout")
-packed__.instances[33] = Instance.new("TextLabel")
+packed__.instances[33] = Instance.new("ImageButton")
 task.wait()
-packed__.instances[34] = Instance.new("UICorner")
-packed__.instances[35] = Instance.new("ImageLabel")
-packed__.instances[36] = Instance.new("UIAspectRatioConstraint")
-packed__.instances[37] = Instance.new("Frame")
-packed__.instances[38] = Instance.new("UIListLayout")
-packed__.instances[39] = Instance.new("ImageButton")
-packed__.instances[40] = Instance.new("UICorner")
-packed__.instances[41] = Instance.new("ImageLabel")
-packed__.instances[42] = Instance.new("UIAspectRatioConstraint")
-packed__.instances[43] = Instance.new("UIPadding")
-packed__.instances[44] = Instance.new("Frame")
-packed__.instances[45] = Instance.new("UICorner")
-packed__.instances[46] = Instance.new("ScrollingFrame")
-packed__.instances[47] = Instance.new("UIListLayout")
-packed__.instances[48] = Instance.new("ImageButton")
-packed__.instances[49] = Instance.new("UIAspectRatioConstraint")
-packed__.instances[50] = Instance.new("UICorner")
-packed__.instances[51] = Instance.new("ImageLabel")
-packed__.instances[52] = Instance.new("TextButton")
-packed__.instances[53] = Instance.new("TextBox")
-packed__.instances[54] = Instance.new("UICorner")
-packed__.instances[55] = Instance.new("UIListLayout")
-packed__.instances[56] = Instance.new("UIPadding")
-packed__.instances[57] = Instance.new("ImageButton")
-packed__.instances[58] = Instance.new("ImageLabel")
-packed__.instances[59] = Instance.new("UIAspectRatioConstraint")
-packed__.instances[60] = Instance.new("UIPadding")
-packed__.instances[61] = Instance.new("UIListLayout")
-packed__.instances[62] = Instance.new("Frame")
-packed__.instances[63] = Instance.new("UIListLayout")
-packed__.instances[64] = Instance.new("UIShadow")
-packed__.instances[65] = Instance.new("UIScale")
+packed__.instances[34] = Instance.new("UIAspectRatioConstraint")
+packed__.instances[35] = Instance.new("UICorner")
+packed__.instances[36] = Instance.new("ImageLabel")
+packed__.instances[37] = Instance.new("TextButton")
+packed__.instances[38] = Instance.new("TextBox")
+packed__.instances[39] = Instance.new("UICorner")
+packed__.instances[40] = Instance.new("UIListLayout")
+packed__.instances[41] = Instance.new("UIPadding")
+packed__.instances[42] = Instance.new("ImageButton")
+packed__.instances[43] = Instance.new("ImageLabel")
+packed__.instances[44] = Instance.new("UIAspectRatioConstraint")
+packed__.instances[45] = Instance.new("UIPadding")
+packed__.instances[46] = Instance.new("UIListLayout")
+packed__.instances[47] = Instance.new("Frame")
+packed__.instances[48] = Instance.new("UIListLayout")
+packed__.instances[49] = Instance.new("UIShadow")
+packed__.instances[50] = Instance.new("UIScale")
+packed__.instances[51] = Instance.new("ImageButton")
+packed__.instances[52] = Instance.new("UICorner")
+packed__.instances[53] = Instance.new("UIAspectRatioConstraint")
+packed__.instances[54] = Instance.new("Frame")
+packed__.instances[55] = Instance.new("Frame")
+packed__.instances[56] = Instance.new("UICorner")
+packed__.instances[57] = Instance.new("Frame")
+packed__.instances[58] = Instance.new("UICorner")
+packed__.instances[59] = Instance.new("Frame")
+packed__.instances[60] = Instance.new("UICorner")
+packed__.instances[61] = Instance.new("ImageLabel")
+packed__.instances[62] = Instance.new("ModuleScript")
+packed__.instances[63] = Instance.new("ModuleScript")
+packed__.instances[64] = Instance.new("Frame")
+packed__.instances[65] = Instance.new("UIListLayout")
 task.wait()
 packed__.instances[66] = Instance.new("ImageButton")
 packed__.instances[67] = Instance.new("UICorner")
-packed__.instances[68] = Instance.new("UIAspectRatioConstraint")
-packed__.instances[69] = Instance.new("Frame")
-packed__.instances[70] = Instance.new("Frame")
+packed__.instances[68] = Instance.new("UIStroke")
+packed__.instances[69] = Instance.new("ImageLabel")
+packed__.instances[70] = Instance.new("ImageButton")
 packed__.instances[71] = Instance.new("UICorner")
-packed__.instances[72] = Instance.new("Frame")
-packed__.instances[73] = Instance.new("UICorner")
-packed__.instances[74] = Instance.new("Frame")
+packed__.instances[72] = Instance.new("UIStroke")
+packed__.instances[73] = Instance.new("ImageLabel")
+packed__.instances[74] = Instance.new("ImageButton")
 packed__.instances[75] = Instance.new("UICorner")
-packed__.instances[76] = Instance.new("ImageLabel")
-packed__.instances[77] = Instance.new("ModuleScript")
-packed__.instances[78] = Instance.new("ModuleScript")
-packed__.instances[79] = Instance.new("ScreenGui")
-packed__.instances[80] = Instance.new("TextLabel")
-packed__.instances[81] = Instance.new("UIStroke")
-packed__.instances[82] = Instance.new("ImageButton")
-packed__.instances[83] = Instance.new("ModuleScript")
-packed__.instances[84] = Instance.new("ModuleScript")
+packed__.instances[76] = Instance.new("UIStroke")
+packed__.instances[77] = Instance.new("ImageLabel")
+packed__.instances[78] = Instance.new("ImageButton")
+packed__.instances[79] = Instance.new("UICorner")
+packed__.instances[80] = Instance.new("UIStroke")
+packed__.instances[81] = Instance.new("ImageLabel")
+packed__.instances[82] = Instance.new("Frame")
+packed__.instances[83] = Instance.new("TextLabel")
+packed__.instances[84] = Instance.new("Frame")
 packed__.instances[85] = Instance.new("ModuleScript")
-packed__.instances[86] = Instance.new("ModuleScript")
-packed__.instances[87] = Instance.new("ModuleScript")
-packed__.instances[88] = Instance.new("ModuleScript")
-packed__.instances[89] = Instance.new("ModuleScript")
-packed__.instances[90] = Instance.new("ModuleScript")
-packed__.instances[91] = Instance.new("ModuleScript")
-packed__.instances[92] = Instance.new("Folder")
-packed__.instances[93] = Instance.new("BindableEvent")
-packed__.instances[94] = Instance.new("BindableEvent")
-packed__.instances[95] = Instance.new("Folder")
-packed__.instances[96] = Instance.new("ModuleScript")
-packed__.instances[97] = Instance.new("StringValue")
+packed__.instances[86] = Instance.new("ScreenGui")
+packed__.instances[87] = Instance.new("ImageButton")
+packed__.instances[88] = Instance.new("Frame")
+packed__.instances[89] = Instance.new("UICorner")
+packed__.instances[90] = Instance.new("UIStroke")
+packed__.instances[91] = Instance.new("UIPadding")
+packed__.instances[92] = Instance.new("UIListLayout")
+packed__.instances[93] = Instance.new("TextLabel")
+packed__.instances[94] = Instance.new("TextLabel")
+packed__.instances[95] = Instance.new("UICorner")
+packed__.instances[96] = Instance.new("UIStroke")
+packed__.instances[97] = Instance.new("ModuleScript")
 task.wait()
 packed__.instances[98] = Instance.new("ModuleScript")
 packed__.instances[99] = Instance.new("ModuleScript")
@@ -187,883 +187,976 @@ packed__.instances[100] = Instance.new("ModuleScript")
 packed__.instances[101] = Instance.new("ModuleScript")
 packed__.instances[102] = Instance.new("ModuleScript")
 packed__.instances[103] = Instance.new("ModuleScript")
-packed__.instances[104] = Instance.new("ScreenGui")
-packed__.instances[105] = Instance.new("Frame")
-packed__.instances[106] = Instance.new("UIListLayout")
-packed__.instances[107] = Instance.new("UIPadding")
-packed__.instances[108] = Instance.new("Frame")
-packed__.instances[109] = Instance.new("Frame")
-packed__.instances[110] = Instance.new("UIPadding")
-packed__.instances[111] = Instance.new("ImageLabel")
-packed__.instances[112] = Instance.new("UIAspectRatioConstraint")
-packed__.instances[113] = Instance.new("UICorner")
-packed__.instances[114] = Instance.new("TextLabel")
-packed__.instances[115] = Instance.new("UICorner")
-packed__.instances[116] = Instance.new("UIListLayout")
-packed__.instances[117] = Instance.new("UICorner")
-packed__.instances[118] = Instance.new("ImageButton")
-packed__.instances[119] = Instance.new("UICorner")
-packed__.instances[120] = Instance.new("UIShadow")
-packed__.instances[121] = Instance.new("ModuleScript")
-packed__.instances[122] = Instance.new("ModuleScript")
-packed__.instances[123] = Instance.new("ModuleScript")
-packed__.instances[124] = Instance.new("ModuleScript")
-packed__.instances[125] = Instance.new("ModuleScript")
+packed__.instances[104] = Instance.new("ModuleScript")
+packed__.instances[105] = Instance.new("ModuleScript")
+packed__.instances[106] = Instance.new("Folder")
+packed__.instances[107] = Instance.new("BindableEvent")
+packed__.instances[108] = Instance.new("BindableEvent")
+packed__.instances[109] = Instance.new("Folder")
+packed__.instances[110] = Instance.new("ModuleScript")
+packed__.instances[111] = Instance.new("StringValue")
+packed__.instances[112] = Instance.new("ModuleScript")
+packed__.instances[113] = Instance.new("ModuleScript")
+packed__.instances[114] = Instance.new("ModuleScript")
+packed__.instances[115] = Instance.new("ModuleScript")
+packed__.instances[116] = Instance.new("ModuleScript")
+packed__.instances[117] = Instance.new("ModuleScript")
+packed__.instances[118] = Instance.new("ScreenGui")
+packed__.instances[119] = Instance.new("Frame")
+packed__.instances[120] = Instance.new("UIListLayout")
+packed__.instances[121] = Instance.new("UIPadding")
+packed__.instances[122] = Instance.new("Frame")
+packed__.instances[123] = Instance.new("Frame")
+packed__.instances[124] = Instance.new("UIPadding")
+packed__.instances[125] = Instance.new("ImageLabel")
+packed__.instances[126] = Instance.new("UIAspectRatioConstraint")
+packed__.instances[127] = Instance.new("UICorner")
+packed__.instances[128] = Instance.new("TextLabel")
+packed__.instances[129] = Instance.new("UICorner")
+task.wait()
+packed__.instances[130] = Instance.new("UIListLayout")
+packed__.instances[131] = Instance.new("UICorner")
+packed__.instances[132] = Instance.new("ImageButton")
+packed__.instances[133] = Instance.new("UICorner")
+packed__.instances[134] = Instance.new("UIShadow")
+packed__.instances[135] = Instance.new("ModuleScript")
+packed__.instances[136] = Instance.new("ModuleScript")
+packed__.instances[137] = Instance.new("ModuleScript")
+packed__.instances[138] = Instance.new("ModuleScript")
+packed__.instances[139] = Instance.new("ModuleScript")
 for id, instance in packed__.instances do packed__.ids[instance] = id end
 print("Iniciando propiedades...")
 task.wait()
-packed__.set(2, "Name", "Templates")
-packed__.set(3, "Name", "RootContent")
-packed__.set(3, "BackgroundTransparency", 1)
+packed__.set(2, "Name", "BorrarScriptGui")
+packed__.set(2, "ClipToDeviceSafeArea", false)
+packed__.set(2, "DisplayOrder", 999999995)
+packed__.set(2, "IgnoreGuiInset", true)
+packed__.set(2, "ScreenInsets", Enum.ScreenInsets.DeviceSafeInsets)
+packed__.set(2, "ResetOnSpawn", false)
+packed__.set(2, "ZIndexBehavior", Enum.ZIndexBehavior.Sibling)
+packed__.set(3, "Name", "BorrarScript")
+packed__.set(3, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal))
+packed__.set(3, "Text", "Borrar script")
+packed__.set(3, "TextColor", BrickColor.new(1001))
+packed__.set(3, "TextColor3", Color3.new(1, 1, 1))
+packed__.set(3, "TextSize", 18)
+packed__.set(3, "AnchorPoint", Vector2.new(0.5, 1))
+packed__.set(3, "BackgroundColor", BrickColor.new(154))
+packed__.set(3, "BackgroundColor3", Color3.new(0.58823531866073608, 0.13725490868091583, 0.13725490868091583))
 packed__.set(3, "BorderSizePixel", 0)
+packed__.set(3, "Position", UDim2.new(0.5, 0, 1, -18))
+packed__.set(3, "Size", UDim2.new(0, 170, 0, 44))
+packed__.set(3, "ZIndex", 2)
+packed__.set(4, "Name", "UICorner")
+packed__.set(4, "BottomLeftRadius", UDim.new(0, 10))
 task.wait()
-packed__.set(3, "ClipsDescendants", true)
-packed__.set(3, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(4, "Name", "ButtonA")
-packed__.set(4, "Text", "Abrir A (nivel 2)")
-packed__.set(4, "TextColor", BrickColor.new(1001))
-packed__.set(4, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(4, "TextScaled", true)
-packed__.set(4, "TextSize", 14)
-packed__.set(4, "TextWrapped", true)
-packed__.set(4, "BackgroundColor", BrickColor.new(26))
-packed__.set(4, "BackgroundColor3", Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))
-packed__.set(4, "Position", UDim2.new(0, 6, 0, 6))
-packed__.set(4, "Size", UDim2.new(0.5, -10, 0, 34))
-packed__.set(5, "Name", "ButtonB")
-packed__.set(5, "Text", "Abrir B (nivel 2)")
-packed__.set(5, "TextColor", BrickColor.new(1001))
-packed__.set(5, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(5, "TextScaled", true)
-packed__.set(5, "TextSize", 14)
-packed__.set(5, "TextWrapped", true)
-packed__.set(5, "BackgroundColor", BrickColor.new(26))
-packed__.set(5, "BackgroundColor3", Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))
-packed__.set(5, "Position", UDim2.new(0.5, 4, 0, 6))
-packed__.set(5, "Size", UDim2.new(0.5, -10, 0, 34))
-packed__.set(6, "Name", "ButtonScale50")
-packed__.set(6, "Text", "Escala 50%")
-packed__.set(6, "TextColor", BrickColor.new(1001))
-packed__.set(6, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(6, "TextScaled", true)
-packed__.set(6, "TextSize", 14)
-packed__.set(6, "TextWrapped", true)
-packed__.set(6, "BackgroundColor", BrickColor.new(26))
+packed__.set(4, "BottomRightRadius", UDim.new(0, 10))
+packed__.set(4, "CornerRadius", UDim.new(0, 10))
+packed__.set(4, "TopLeftRadius", UDim.new(0, 10))
+packed__.set(4, "TopRightRadius", UDim.new(0, 10))
+packed__.set(5, "Name", "Icon")
+packed__.set(5, "ScaleType", Enum.ScaleType.Fit)
+packed__.set(5, "AnchorPoint", Vector2.new(0, 0.5))
+packed__.set(5, "BackgroundTransparency", 1)
+packed__.set(5, "BorderSizePixel", 0)
+packed__.set(5, "Position", UDim2.new(0, 8, 0.5, 0))
+packed__.set(5, "Size", UDim2.new(0, 18, 0, 18))
+packed__.set(5, "Visible", false)
+packed__.set(5, "ZIndex", 2)
+packed__.set(6, "Name", "Dependencias")
+packed__.set(7, "Name", "CreateApplicationUI")
+packed__.set(8, "Name", "ApplicationsScreenGui")
+packed__.set(8, "ClipToDeviceSafeArea", false)
+packed__.set(8, "DisplayOrder", 999999990)
+packed__.set(8, "IgnoreGuiInset", true)
+packed__.set(8, "ScreenInsets", Enum.ScreenInsets.DeviceSafeInsets)
+packed__.set(8, "ResetOnSpawn", false)
+packed__.set(8, "ZIndexBehavior", Enum.ZIndexBehavior.Sibling)
+packed__.set(9, "Name", "ExampleApplication")
+packed__.set(9, "ImageTransparency", 1)
+packed__.set(9, "AutoButtonColor", false)
+packed__.set(9, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(9, "BackgroundColor", BrickColor.new(199))
+packed__.set(9, "BackgroundColor3", Color3.new(0.38039219379425049, 0.38039219379425049, 0.38039219379425049))
+packed__.set(9, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(9, "BorderSizePixel", 0)
+packed__.set(9, "Position", UDim2.new(0.46360152959823608, 0, 0.5, 0))
+packed__.set(9, "Size", UDim2.new(0.42720305919647217, 0, 0.5, 0))
 task.wait()
-packed__.set(6, "BackgroundColor3", Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))
-packed__.set(6, "Position", UDim2.new(0, 6, 0, 46))
-packed__.set(6, "Size", UDim2.new(0.5, -10, 0, 34))
-packed__.set(7, "Name", "ButtonScale100")
-packed__.set(7, "Text", "Escala 100%")
-packed__.set(7, "TextColor", BrickColor.new(1001))
-packed__.set(7, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(7, "TextScaled", true)
-packed__.set(7, "TextSize", 14)
-packed__.set(7, "TextWrapped", true)
-packed__.set(7, "BackgroundColor", BrickColor.new(26))
-packed__.set(7, "BackgroundColor3", Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))
-packed__.set(7, "Position", UDim2.new(0.5, 4, 0, 46))
-packed__.set(7, "Size", UDim2.new(0.5, -10, 0, 34))
-packed__.set(8, "Name", "ButtonScale150")
-packed__.set(8, "Text", "Escala 150%")
-packed__.set(8, "TextColor", BrickColor.new(1001))
-packed__.set(8, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(8, "TextScaled", true)
-packed__.set(8, "TextSize", 14)
-packed__.set(8, "TextWrapped", true)
-packed__.set(8, "BackgroundColor", BrickColor.new(26))
-packed__.set(8, "BackgroundColor3", Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))
-packed__.set(8, "Position", UDim2.new(0, 6, 0, 86))
-packed__.set(8, "Size", UDim2.new(0.5, -10, 0, 34))
-packed__.set(9, "Name", "ButtonScale200")
-packed__.set(9, "Text", "Escala 200%")
-packed__.set(9, "TextColor", BrickColor.new(1001))
-packed__.set(9, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(9, "TextScaled", true)
-packed__.set(9, "TextSize", 14)
-packed__.set(9, "TextWrapped", true)
-task.wait()
-packed__.set(9, "BackgroundColor", BrickColor.new(26))
-packed__.set(9, "BackgroundColor3", Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))
-packed__.set(9, "Position", UDim2.new(0.5, 4, 0, 86))
-packed__.set(9, "Size", UDim2.new(0.5, -10, 0, 34))
-packed__.set(10, "Name", "AContent")
-packed__.set(10, "BackgroundTransparency", 1)
-packed__.set(10, "BorderSizePixel", 0)
-packed__.set(10, "ClipsDescendants", true)
-packed__.set(10, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(11, "Name", "LockInfo")
-packed__.set(11, "Text", "Candado en la barra (boton)")
-packed__.set(11, "TextColor", BrickColor.new(1001))
-packed__.set(11, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(11, "TextSize", 14)
-packed__.set(11, "TextWrapped", true)
+packed__.set(9, "ZIndex", 999999990)
+packed__.set(10, "Name", "UICorner")
+packed__.set(11, "Name", "Frame")
+packed__.set(11, "BackgroundColor", BrickColor.new(1001))
+packed__.set(11, "BackgroundColor3", Color3.new(1, 1, 1))
 packed__.set(11, "BackgroundTransparency", 1)
+packed__.set(11, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(11, "BorderSizePixel", 0)
-packed__.set(11, "Position", UDim2.new(0, 8, 0, 4))
-packed__.set(11, "Size", UDim2.new(1, -16, 0, 28))
-packed__.set(12, "Name", "ButtonA1")
-packed__.set(12, "Text", "Abrir A1 (nivel 3)")
-packed__.set(12, "TextColor", BrickColor.new(1001))
-packed__.set(12, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(12, "TextScaled", true)
-packed__.set(12, "TextSize", 14)
-packed__.set(12, "TextWrapped", true)
-packed__.set(12, "BackgroundColor", BrickColor.new(26))
-packed__.set(12, "BackgroundColor3", Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))
-packed__.set(12, "Position", UDim2.new(0, 8, 0, 38))
-packed__.set(12, "Size", UDim2.new(0, 180, 0, 36))
-packed__.set(13, "Name", "BContent")
-packed__.set(13, "BackgroundTransparency", 1)
-task.wait()
+packed__.set(11, "ClipsDescendants", true)
+packed__.set(11, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(12, "Name", "UIPadding")
+packed__.set(12, "PaddingBottom", UDim.new(0, 5))
+packed__.set(12, "PaddingLeft", UDim.new(0, 5))
+packed__.set(12, "PaddingRight", UDim.new(0, 5))
+packed__.set(12, "PaddingTop", UDim.new(0, 5))
+packed__.set(13, "Name", "Bar")
+packed__.set(13, "AutoButtonColor", false)
+packed__.set(13, "AnchorPoint", Vector2.new(0.5, 0))
+packed__.set(13, "AutomaticSize", Enum.AutomaticSize.Y)
+packed__.set(13, "BackgroundColor", BrickColor.new(1003))
+packed__.set(13, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(13, "BackgroundTransparency", 0.60000002384185791)
+packed__.set(13, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(13, "BorderSizePixel", 0)
-packed__.set(13, "ClipsDescendants", true)
-packed__.set(13, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(14, "Name", "Info")
-packed__.set(14, "Text", "Ventana B: candado fijado por script")
-packed__.set(14, "TextColor", BrickColor.new(1001))
-packed__.set(14, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(14, "TextSize", 14)
-packed__.set(14, "TextWrapped", true)
-packed__.set(14, "BackgroundTransparency", 1)
-packed__.set(14, "BorderSizePixel", 0)
-packed__.set(14, "Position", UDim2.new(0, 8, 0, 4))
-packed__.set(14, "Size", UDim2.new(1, -16, 0, 48))
-packed__.set(15, "Name", "A1Content")
-packed__.set(15, "BackgroundTransparency", 1)
-packed__.set(15, "BorderSizePixel", 0)
-packed__.set(15, "ClipsDescendants", true)
-packed__.set(15, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(16, "Name", "Info")
-packed__.set(16, "Text", "Ventana A1 (nivel 3)")
-packed__.set(16, "TextColor", BrickColor.new(1001))
-packed__.set(16, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(16, "TextSize", 14)
-packed__.set(16, "TextWrapped", true)
-packed__.set(16, "BackgroundTransparency", 1)
-packed__.set(16, "BorderSizePixel", 0)
-packed__.set(16, "Position", UDim2.new(0, 8, 0, 4))
-packed__.set(16, "Size", UDim2.new(1, -16, 0, 36))
-packed__.set(17, "Name", "BorrarScriptGui")
-packed__.set(17, "ClipToDeviceSafeArea", false)
-packed__.set(17, "DisplayOrder", 999999995)
-packed__.set(17, "IgnoreGuiInset", true)
+packed__.set(13, "Position", UDim2.new(0.5, 0, 0, 0))
+packed__.set(13, "Size", UDim2.new(1, 0, 0, 15))
+packed__.set(14, "Name", "UICorner")
+packed__.set(15, "Name", "UIListLayout")
+packed__.set(15, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(15, "FillDirection", Enum.FillDirection.Horizontal)
+packed__.set(15, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
+packed__.set(15, "SortOrder", Enum.SortOrder.LayoutOrder)
 task.wait()
-packed__.set(17, "ScreenInsets", Enum.ScreenInsets.DeviceSafeInsets)
-packed__.set(17, "ResetOnSpawn", false)
-packed__.set(17, "ZIndexBehavior", Enum.ZIndexBehavior.Sibling)
-packed__.set(18, "Name", "BorrarScript")
-packed__.set(18, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal))
-packed__.set(18, "Text", "Borrar script")
+packed__.set(15, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(16, "Name", "Left")
+packed__.set(16, "AutomaticSize", Enum.AutomaticSize.X)
+packed__.set(16, "BackgroundColor", BrickColor.new(1001))
+packed__.set(16, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(16, "BackgroundTransparency", 1)
+packed__.set(16, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(16, "BorderSizePixel", 0)
+packed__.set(16, "Size", UDim2.new(0, 15, 0, 15))
+packed__.set(17, "Name", "UIListLayout")
+packed__.set(17, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(17, "ItemLineAlignment", Enum.ItemLineAlignment.Center)
+packed__.set(17, "Padding", UDim.new(0, 10))
+packed__.set(17, "FillDirection", Enum.FillDirection.Horizontal)
+packed__.set(17, "SortOrder", Enum.SortOrder.LayoutOrder)
+packed__.set(17, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(18, "Name", "Textlabel")
+packed__.set(18, "Text", "example_Application")
 packed__.set(18, "TextColor", BrickColor.new(1001))
 packed__.set(18, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(18, "TextSize", 18)
-packed__.set(18, "AnchorPoint", Vector2.new(0.5, 1))
-packed__.set(18, "BackgroundColor", BrickColor.new(154))
-packed__.set(18, "BackgroundColor3", Color3.new(0.58823531866073608, 0.13725490868091583, 0.13725490868091583))
+packed__.set(18, "TextScaled", true)
+packed__.set(18, "TextWrapped", true)
+packed__.set(18, "TextXAlignment", Enum.TextXAlignment.Left)
+packed__.set(18, "Active", true)
+packed__.set(18, "AutomaticSize", Enum.AutomaticSize.X)
+packed__.set(18, "BackgroundColor", BrickColor.new(1003))
+packed__.set(18, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(18, "BackgroundTransparency", 1)
+packed__.set(18, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(18, "BorderSizePixel", 0)
-packed__.set(18, "Position", UDim2.new(0.5, 0, 1, -18))
-packed__.set(18, "Size", UDim2.new(0, 170, 0, 44))
-packed__.set(18, "ZIndex", 2)
-packed__.set(19, "Name", "UICorner")
-packed__.set(19, "BottomLeftRadius", UDim.new(0, 10))
-packed__.set(19, "BottomRightRadius", UDim.new(0, 10))
-packed__.set(19, "CornerRadius", UDim.new(0, 10))
-packed__.set(19, "TopLeftRadius", UDim.new(0, 10))
-packed__.set(19, "TopRightRadius", UDim.new(0, 10))
-packed__.set(20, "Name", "Icon")
-packed__.set(20, "ScaleType", Enum.ScaleType.Fit)
-packed__.set(20, "AnchorPoint", Vector2.new(0, 0.5))
-packed__.set(20, "BackgroundTransparency", 1)
-packed__.set(20, "BorderSizePixel", 0)
-packed__.set(20, "Position", UDim2.new(0, 8, 0.5, 0))
-packed__.set(20, "Size", UDim2.new(0, 18, 0, 18))
-packed__.set(20, "Visible", false)
-packed__.set(20, "ZIndex", 2)
-packed__.set(21, "Name", "Dependencias")
+packed__.set(18, "LayoutOrder", 1)
+packed__.set(18, "Size", UDim2.new(0, 0, 1, 0))
 task.wait()
-packed__.set(22, "Name", "CreateApplicationUI")
-packed__.set(23, "Name", "ApplicationsScreenGui")
-packed__.set(23, "ClipToDeviceSafeArea", false)
-packed__.set(23, "DisplayOrder", 999999990)
-packed__.set(23, "IgnoreGuiInset", true)
-packed__.set(23, "ScreenInsets", Enum.ScreenInsets.DeviceSafeInsets)
-packed__.set(23, "ResetOnSpawn", false)
-packed__.set(23, "ZIndexBehavior", Enum.ZIndexBehavior.Sibling)
-packed__.set(24, "Name", "ExampleApplication")
-packed__.set(24, "ImageTransparency", 1)
-packed__.set(24, "AutoButtonColor", false)
-packed__.set(24, "AnchorPoint", Vector2.new(0.5, 0.5))
-packed__.set(24, "BackgroundColor", BrickColor.new(199))
-packed__.set(24, "BackgroundColor3", Color3.new(0.38039219379425049, 0.38039219379425049, 0.38039219379425049))
+packed__.set(19, "Name", "UICorner")
+packed__.set(20, "Name", "Icon")
+packed__.set(20, "Image", "rbxassetid://76353728742756")
+packed__.set(20, "ImageContent", Content.fromUri("rbxassetid://76353728742756"))
+packed__.set(20, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(20, "BackgroundColor", BrickColor.new(1001))
+packed__.set(20, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(20, "BackgroundTransparency", 1)
+packed__.set(20, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(20, "BorderSizePixel", 0)
+packed__.set(20, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(20, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(21, "Name", "UIAspectRatioConstraint")
+packed__.set(22, "Name", "Right")
+packed__.set(22, "AutomaticSize", Enum.AutomaticSize.X)
+packed__.set(22, "BackgroundColor", BrickColor.new(1001))
+packed__.set(22, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(22, "BackgroundTransparency", 1)
+packed__.set(22, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(22, "BorderSizePixel", 0)
+packed__.set(22, "Size", UDim2.new(0, 15, 0, 15))
+packed__.set(23, "Name", "UIListLayout")
+packed__.set(23, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(23, "ItemLineAlignment", Enum.ItemLineAlignment.Center)
+packed__.set(23, "Padding", UDim.new(0, 2))
+packed__.set(23, "FillDirection", Enum.FillDirection.Horizontal)
+packed__.set(23, "HorizontalAlignment", Enum.HorizontalAlignment.Right)
+packed__.set(23, "SortOrder", Enum.SortOrder.LayoutOrder)
+packed__.set(23, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(24, "Name", "ExampleButton")
+packed__.set(24, "BackgroundColor", BrickColor.new(1003))
+packed__.set(24, "BackgroundColor3", Color3.new(0, 0, 0))
+task.wait()
+packed__.set(24, "BackgroundTransparency", 1)
 packed__.set(24, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(24, "BorderSizePixel", 0)
-packed__.set(24, "Position", UDim2.new(0.46360152959823608, 0, 0.5, 0))
-packed__.set(24, "Size", UDim2.new(0.42720305919647217, 0, 0.5, 0))
-packed__.set(24, "ZIndex", 999999990)
+packed__.set(24, "LayoutOrder", 5)
+packed__.set(24, "Size", UDim2.new(0, 30, 1, 0))
 packed__.set(25, "Name", "UICorner")
-packed__.set(26, "Name", "Frame")
+packed__.set(26, "Name", "ImageLabel")
+packed__.set(26, "Image", "rbxassetid://103344771690872")
+packed__.set(26, "ImageContent", Content.fromUri("rbxassetid://103344771690872"))
+packed__.set(26, "AnchorPoint", Vector2.new(0.5, 0.5))
 packed__.set(26, "BackgroundColor", BrickColor.new(1001))
 packed__.set(26, "BackgroundColor3", Color3.new(1, 1, 1))
 packed__.set(26, "BackgroundTransparency", 1)
 packed__.set(26, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(26, "BorderSizePixel", 0)
-packed__.set(26, "ClipsDescendants", true)
-packed__.set(26, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(27, "Name", "UIPadding")
-packed__.set(27, "PaddingBottom", UDim.new(0, 5))
-packed__.set(27, "PaddingLeft", UDim.new(0, 5))
-packed__.set(27, "PaddingRight", UDim.new(0, 5))
+packed__.set(26, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(26, "Size", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(27, "Name", "UIAspectRatioConstraint")
+packed__.set(28, "Name", "UIPadding")
+packed__.set(28, "PaddingBottom", UDim.new(0, 3))
+packed__.set(28, "PaddingLeft", UDim.new(0, 3))
+packed__.set(28, "PaddingRight", UDim.new(0, 3))
+packed__.set(28, "PaddingTop", UDim.new(0, 3))
+packed__.set(29, "Name", "TabsFrame")
+packed__.set(29, "AnchorPoint", Vector2.new(0.5, 1))
+packed__.set(29, "BackgroundColor", BrickColor.new(1003))
+packed__.set(29, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(29, "BackgroundTransparency", 0.60000002384185791)
+packed__.set(29, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(29, "BorderSizePixel", 0)
+packed__.set(29, "Position", UDim2.new(0.5, 0, 1, 0))
+packed__.set(29, "Size", UDim2.new(1, 0, 1, -30))
 task.wait()
-packed__.set(27, "PaddingTop", UDim.new(0, 5))
-packed__.set(28, "Name", "Bar")
-packed__.set(28, "AutoButtonColor", false)
-packed__.set(28, "AnchorPoint", Vector2.new(0.5, 0))
-packed__.set(28, "AutomaticSize", Enum.AutomaticSize.Y)
-packed__.set(28, "BackgroundColor", BrickColor.new(1003))
-packed__.set(28, "BackgroundColor3", Color3.new(0, 0, 0))
-packed__.set(28, "BackgroundTransparency", 0.60000002384185791)
-packed__.set(28, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(28, "BorderSizePixel", 0)
-packed__.set(28, "Position", UDim2.new(0.5, 0, 0, 0))
-packed__.set(28, "Size", UDim2.new(1, 0, 0, 15))
-packed__.set(29, "Name", "UICorner")
-packed__.set(30, "Name", "UIListLayout")
-packed__.set(30, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(30, "FillDirection", Enum.FillDirection.Horizontal)
-packed__.set(30, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
-packed__.set(30, "SortOrder", Enum.SortOrder.LayoutOrder)
-packed__.set(30, "VerticalAlignment", Enum.VerticalAlignment.Center)
-packed__.set(31, "Name", "Left")
-packed__.set(31, "AutomaticSize", Enum.AutomaticSize.X)
+packed__.set(30, "Name", "UICorner")
+packed__.set(31, "Name", "Tabs")
+packed__.set(31, "AutomaticCanvasSize", Enum.AutomaticSize.X)
+packed__.set(31, "CanvasSize", UDim2.new(0, 0, 0, 0))
+packed__.set(31, "HorizontalScrollBarInset", Enum.ScrollBarInset.Always)
+packed__.set(31, "ScrollBarThickness", 4)
+packed__.set(31, "ScrollingDirection", Enum.ScrollingDirection.X)
+packed__.set(31, "VerticalScrollBarInset", Enum.ScrollBarInset.Always)
+packed__.set(31, "Active", true)
 packed__.set(31, "BackgroundColor", BrickColor.new(1001))
 packed__.set(31, "BackgroundColor3", Color3.new(1, 1, 1))
 packed__.set(31, "BackgroundTransparency", 1)
 packed__.set(31, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(31, "BorderSizePixel", 0)
-packed__.set(31, "Size", UDim2.new(0, 15, 0, 15))
+packed__.set(31, "Size", UDim2.new(1, 0, 0, 25))
 packed__.set(32, "Name", "UIListLayout")
-packed__.set(32, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(32, "ItemLineAlignment", Enum.ItemLineAlignment.Center)
-packed__.set(32, "Padding", UDim.new(0, 10))
+packed__.set(32, "Padding", UDim.new(0, 5))
 packed__.set(32, "FillDirection", Enum.FillDirection.Horizontal)
-task.wait()
 packed__.set(32, "SortOrder", Enum.SortOrder.LayoutOrder)
 packed__.set(32, "VerticalAlignment", Enum.VerticalAlignment.Center)
-packed__.set(33, "Name", "Textlabel")
-packed__.set(33, "Text", "example_Application")
-packed__.set(33, "TextColor", BrickColor.new(1001))
-packed__.set(33, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(33, "TextScaled", true)
-packed__.set(33, "TextWrapped", true)
-packed__.set(33, "TextXAlignment", Enum.TextXAlignment.Left)
-packed__.set(33, "Active", true)
-packed__.set(33, "AutomaticSize", Enum.AutomaticSize.X)
+packed__.set(33, "Name", "AddTabButton")
+packed__.set(33, "ImageTransparency", 1)
 packed__.set(33, "BackgroundColor", BrickColor.new(1003))
 packed__.set(33, "BackgroundColor3", Color3.new(0, 0, 0))
 packed__.set(33, "BackgroundTransparency", 1)
 packed__.set(33, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(33, "BorderSizePixel", 0)
 packed__.set(33, "LayoutOrder", 1)
-packed__.set(33, "Size", UDim2.new(0, 0, 1, 0))
-packed__.set(34, "Name", "UICorner")
-packed__.set(35, "Name", "Icon")
-packed__.set(35, "Image", "rbxassetid://76353728742756")
-packed__.set(35, "ImageContent", Content.fromUri("rbxassetid://76353728742756"))
-packed__.set(35, "AnchorPoint", Vector2.new(0.5, 0.5))
-packed__.set(35, "BackgroundColor", BrickColor.new(1001))
-packed__.set(35, "BackgroundColor3", Color3.new(1, 1, 1))
-packed__.set(35, "BackgroundTransparency", 1)
-packed__.set(35, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(35, "BorderSizePixel", 0)
-packed__.set(35, "Position", UDim2.new(0.5, 0, 0.5, 0))
-packed__.set(35, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(36, "Name", "UIAspectRatioConstraint")
-packed__.set(37, "Name", "Right")
+packed__.set(33, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(34, "Name", "UIAspectRatioConstraint")
+packed__.set(35, "Name", "UICorner")
+packed__.set(35, "BottomLeftRadius", UDim.new(0, 5))
 task.wait()
+packed__.set(35, "BottomRightRadius", UDim.new(0, 5))
+packed__.set(35, "CornerRadius", UDim.new(0, 5))
+packed__.set(35, "TopLeftRadius", UDim.new(0, 5))
+packed__.set(35, "TopRightRadius", UDim.new(0, 5))
+packed__.set(36, "Name", "ImageLabel")
+packed__.set(36, "Image", "rbxassetid://78654787894867")
+packed__.set(36, "ImageContent", Content.fromUri("rbxassetid://78654787894867"))
+packed__.set(36, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(36, "BackgroundColor", BrickColor.new(1001))
+packed__.set(36, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(36, "BackgroundTransparency", 1)
+packed__.set(36, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(36, "BorderSizePixel", 0)
+packed__.set(36, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(36, "Size", UDim2.new(0.75, 0, 0.75, 0))
+packed__.set(37, "Name", "ExampleTabButton")
+packed__.set(37, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal))
+packed__.set(37, "Text", "")
+packed__.set(37, "TextColor", BrickColor.new(1001))
+packed__.set(37, "TextColor3", Color3.new(1, 1, 1))
+packed__.set(37, "TextSize", 14)
+packed__.set(37, "TextTransparency", 1)
+packed__.set(37, "TextWrapped", true)
 packed__.set(37, "AutomaticSize", Enum.AutomaticSize.X)
-packed__.set(37, "BackgroundColor", BrickColor.new(1001))
-packed__.set(37, "BackgroundColor3", Color3.new(1, 1, 1))
-packed__.set(37, "BackgroundTransparency", 1)
+packed__.set(37, "BackgroundColor", BrickColor.new(1003))
+packed__.set(37, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(37, "BackgroundTransparency", 0.60000002384185791)
 packed__.set(37, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(37, "BorderSizePixel", 0)
-packed__.set(37, "Size", UDim2.new(0, 15, 0, 15))
-packed__.set(38, "Name", "UIListLayout")
-packed__.set(38, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(38, "ItemLineAlignment", Enum.ItemLineAlignment.Center)
-packed__.set(38, "Padding", UDim.new(0, 2))
-packed__.set(38, "FillDirection", Enum.FillDirection.Horizontal)
-packed__.set(38, "HorizontalAlignment", Enum.HorizontalAlignment.Right)
-packed__.set(38, "SortOrder", Enum.SortOrder.LayoutOrder)
-packed__.set(38, "VerticalAlignment", Enum.VerticalAlignment.Center)
-packed__.set(39, "Name", "ExampleButton")
-packed__.set(39, "BackgroundColor", BrickColor.new(1003))
-packed__.set(39, "BackgroundColor3", Color3.new(0, 0, 0))
-packed__.set(39, "BackgroundTransparency", 1)
-packed__.set(39, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(39, "BorderSizePixel", 0)
-packed__.set(39, "LayoutOrder", 5)
-packed__.set(39, "Size", UDim2.new(0, 30, 1, 0))
-packed__.set(40, "Name", "UICorner")
-packed__.set(41, "Name", "ImageLabel")
-packed__.set(41, "Image", "rbxassetid://103344771690872")
-packed__.set(41, "ImageContent", Content.fromUri("rbxassetid://103344771690872"))
-packed__.set(41, "AnchorPoint", Vector2.new(0.5, 0.5))
-packed__.set(41, "BackgroundColor", BrickColor.new(1001))
-packed__.set(41, "BackgroundColor3", Color3.new(1, 1, 1))
-packed__.set(41, "BackgroundTransparency", 1)
-packed__.set(41, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(37, "Size", UDim2.new(0, 0, 1, 0))
+packed__.set(38, "Name", "TextBox")
+packed__.set(38, "ClearTextOnFocus", false)
 task.wait()
-packed__.set(41, "BorderSizePixel", 0)
-packed__.set(41, "Position", UDim2.new(0.5, 0, 0.5, 0))
-packed__.set(41, "Size", UDim2.new(0.5, 0, 0.5, 0))
-packed__.set(42, "Name", "UIAspectRatioConstraint")
-packed__.set(43, "Name", "UIPadding")
-packed__.set(43, "PaddingBottom", UDim.new(0, 3))
-packed__.set(43, "PaddingLeft", UDim.new(0, 3))
-packed__.set(43, "PaddingRight", UDim.new(0, 3))
-packed__.set(43, "PaddingTop", UDim.new(0, 3))
-packed__.set(44, "Name", "TabsFrame")
-packed__.set(44, "AnchorPoint", Vector2.new(0.5, 1))
-packed__.set(44, "BackgroundColor", BrickColor.new(1003))
-packed__.set(44, "BackgroundColor3", Color3.new(0, 0, 0))
-packed__.set(44, "BackgroundTransparency", 0.60000002384185791)
-packed__.set(44, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(44, "BorderSizePixel", 0)
-packed__.set(44, "Position", UDim2.new(0.5, 0, 1, 0))
-packed__.set(44, "Size", UDim2.new(1, 0, 1, -30))
-packed__.set(45, "Name", "UICorner")
-packed__.set(46, "Name", "Tabs")
-packed__.set(46, "AutomaticCanvasSize", Enum.AutomaticSize.X)
-packed__.set(46, "CanvasSize", UDim2.new(0, 0, 0, 0))
-packed__.set(46, "HorizontalScrollBarInset", Enum.ScrollBarInset.Always)
-packed__.set(46, "ScrollBarThickness", 4)
-packed__.set(46, "ScrollingDirection", Enum.ScrollingDirection.X)
-packed__.set(46, "VerticalScrollBarInset", Enum.ScrollBarInset.Always)
-packed__.set(46, "Active", true)
-packed__.set(46, "BackgroundColor", BrickColor.new(1001))
-packed__.set(46, "BackgroundColor3", Color3.new(1, 1, 1))
-packed__.set(46, "BackgroundTransparency", 1)
-packed__.set(46, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(46, "BorderSizePixel", 0)
+packed__.set(38, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal))
+packed__.set(38, "PlaceholderText", "Tab name")
+packed__.set(38, "Text", "")
+packed__.set(38, "TextColor", BrickColor.new(1001))
+packed__.set(38, "TextColor3", Color3.new(1, 1, 1))
+packed__.set(38, "TextSize", 14)
+packed__.set(38, "AutomaticSize", Enum.AutomaticSize.X)
+packed__.set(38, "BackgroundColor", BrickColor.new(1001))
+packed__.set(38, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(38, "BackgroundTransparency", 1)
+packed__.set(38, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(38, "BorderSizePixel", 0)
+packed__.set(38, "Size", UDim2.new(0, 0, 1, 0))
+packed__.set(39, "Name", "UICorner")
+packed__.set(39, "BottomLeftRadius", UDim.new(0, 5))
+packed__.set(39, "BottomRightRadius", UDim.new(0, 5))
+packed__.set(39, "CornerRadius", UDim.new(0, 5))
+packed__.set(39, "TopLeftRadius", UDim.new(0, 5))
+packed__.set(39, "TopRightRadius", UDim.new(0, 5))
+packed__.set(40, "Name", "UIListLayout")
+packed__.set(40, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(40, "Padding", UDim.new(0, 3))
+packed__.set(40, "VerticalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(40, "FillDirection", Enum.FillDirection.Horizontal)
+packed__.set(40, "SortOrder", Enum.SortOrder.LayoutOrder)
+packed__.set(40, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(41, "Name", "UIPadding")
+packed__.set(41, "PaddingBottom", UDim.new(0, 1))
+packed__.set(41, "PaddingLeft", UDim.new(0, 1))
+packed__.set(41, "PaddingRight", UDim.new(0, 1))
+packed__.set(41, "PaddingTop", UDim.new(0, 1))
+packed__.set(42, "Name", "CloseButton")
 task.wait()
-packed__.set(46, "Size", UDim2.new(1, 0, 0, 25))
-packed__.set(47, "Name", "UIListLayout")
-packed__.set(47, "Padding", UDim.new(0, 5))
-packed__.set(47, "FillDirection", Enum.FillDirection.Horizontal)
-packed__.set(47, "SortOrder", Enum.SortOrder.LayoutOrder)
-packed__.set(47, "VerticalAlignment", Enum.VerticalAlignment.Center)
-packed__.set(48, "Name", "AddTabButton")
-packed__.set(48, "ImageTransparency", 1)
-packed__.set(48, "BackgroundColor", BrickColor.new(1003))
-packed__.set(48, "BackgroundColor3", Color3.new(0, 0, 0))
-packed__.set(48, "BackgroundTransparency", 1)
-packed__.set(48, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(48, "BorderSizePixel", 0)
-packed__.set(48, "LayoutOrder", 1)
-packed__.set(48, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(49, "Name", "UIAspectRatioConstraint")
-packed__.set(50, "Name", "UICorner")
-packed__.set(50, "BottomLeftRadius", UDim.new(0, 5))
-packed__.set(50, "BottomRightRadius", UDim.new(0, 5))
-packed__.set(50, "CornerRadius", UDim.new(0, 5))
-packed__.set(50, "TopLeftRadius", UDim.new(0, 5))
-packed__.set(50, "TopRightRadius", UDim.new(0, 5))
-packed__.set(51, "Name", "ImageLabel")
-packed__.set(51, "Image", "rbxassetid://78654787894867")
-packed__.set(51, "ImageContent", Content.fromUri("rbxassetid://78654787894867"))
-packed__.set(51, "AnchorPoint", Vector2.new(0.5, 0.5))
-packed__.set(51, "BackgroundColor", BrickColor.new(1001))
-packed__.set(51, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(42, "ImageTransparency", 1)
+packed__.set(42, "BackgroundColor", BrickColor.new(1003))
+packed__.set(42, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(42, "BackgroundTransparency", 1)
+packed__.set(42, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(42, "BorderSizePixel", 0)
+packed__.set(42, "LayoutOrder", 1)
+packed__.set(42, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(43, "Name", "ImageLabel")
+packed__.set(43, "Image", "rbxassetid://103344771690872")
+packed__.set(43, "ImageContent", Content.fromUri("rbxassetid://103344771690872"))
+packed__.set(43, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(43, "BackgroundColor", BrickColor.new(1001))
+packed__.set(43, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(43, "BackgroundTransparency", 1)
+packed__.set(43, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(43, "BorderSizePixel", 0)
+packed__.set(43, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(43, "Size", UDim2.new(0.75, 0, 0.75, 0))
+packed__.set(44, "Name", "UIAspectRatioConstraint")
+packed__.set(45, "Name", "UIPadding")
+packed__.set(45, "PaddingBottom", UDim.new(0, 5))
+packed__.set(45, "PaddingLeft", UDim.new(0, 5))
+packed__.set(45, "PaddingRight", UDim.new(0, 5))
+packed__.set(45, "PaddingTop", UDim.new(0, 5))
+packed__.set(46, "Name", "UIListLayout")
+packed__.set(46, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(46, "Padding", UDim.new(0, 2))
+packed__.set(46, "VerticalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(46, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
+packed__.set(46, "SortOrder", Enum.SortOrder.LayoutOrder)
+packed__.set(47, "Name", "Frame")
+task.wait()
+packed__.set(47, "BackgroundColor", BrickColor.new(1001))
+packed__.set(47, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(47, "BackgroundTransparency", 1)
+packed__.set(47, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(47, "BorderSizePixel", 0)
+packed__.set(47, "ClipsDescendants", true)
+packed__.set(47, "Size", UDim2.new(1, 0, 1, -17))
+packed__.set(48, "Name", "UIListLayout")
+packed__.set(48, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(48, "Padding", UDim.new(0, 5))
+packed__.set(48, "VerticalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(48, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
+packed__.set(48, "SortOrder", Enum.SortOrder.LayoutOrder)
+packed__.set(48, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(49, "Name", "UIShadow")
+packed__.set(49, "BlurRadius", UDim.new(0, 30))
+packed__.set(49, "Offset", UDim2.new(0, 5, 0, 5))
+packed__.set(49, "Spread", UDim2.new(0, 10, 0, 10))
+packed__.set(50, "Name", "WindowScale")
+packed__.set(51, "Name", "LockButtonTemplate")
+packed__.set(51, "BackgroundColor", BrickColor.new(1003))
+packed__.set(51, "BackgroundColor3", Color3.new(0, 0, 0))
 packed__.set(51, "BackgroundTransparency", 1)
 packed__.set(51, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(51, "BorderSizePixel", 0)
-packed__.set(51, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(51, "LayoutOrder", 5)
+packed__.set(51, "Size", UDim2.new(0, 30, 1, 0))
+packed__.set(51, "Visible", false)
+packed__.set(52, "Name", "UICorner")
+packed__.set(53, "Name", "UIAspectRatioConstraint")
+packed__.set(54, "Name", "Icon")
+packed__.set(54, "AnchorPoint", Vector2.new(0.5, 0.5))
 task.wait()
-packed__.set(51, "Size", UDim2.new(0.75, 0, 0.75, 0))
-packed__.set(52, "Name", "ExampleTabButton")
-packed__.set(52, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal))
-packed__.set(52, "Text", "")
-packed__.set(52, "TextColor", BrickColor.new(1001))
-packed__.set(52, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(52, "TextSize", 14)
-packed__.set(52, "TextTransparency", 1)
-packed__.set(52, "TextWrapped", true)
-packed__.set(52, "AutomaticSize", Enum.AutomaticSize.X)
-packed__.set(52, "BackgroundColor", BrickColor.new(1003))
-packed__.set(52, "BackgroundColor3", Color3.new(0, 0, 0))
-packed__.set(52, "BackgroundTransparency", 0.60000002384185791)
-packed__.set(52, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(52, "BorderSizePixel", 0)
-packed__.set(52, "Size", UDim2.new(0, 0, 1, 0))
-packed__.set(53, "Name", "TextBox")
-packed__.set(53, "ClearTextOnFocus", false)
-packed__.set(53, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal))
-packed__.set(53, "PlaceholderText", "Tab name")
-packed__.set(53, "Text", "")
-packed__.set(53, "TextColor", BrickColor.new(1001))
-packed__.set(53, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(53, "TextSize", 14)
-packed__.set(53, "AutomaticSize", Enum.AutomaticSize.X)
-packed__.set(53, "BackgroundColor", BrickColor.new(1001))
-packed__.set(53, "BackgroundColor3", Color3.new(1, 1, 1))
-packed__.set(53, "BackgroundTransparency", 1)
-packed__.set(53, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(53, "BorderSizePixel", 0)
-packed__.set(53, "Size", UDim2.new(0, 0, 1, 0))
-packed__.set(54, "Name", "UICorner")
-task.wait()
-packed__.set(54, "BottomLeftRadius", UDim.new(0, 5))
-packed__.set(54, "BottomRightRadius", UDim.new(0, 5))
-packed__.set(54, "CornerRadius", UDim.new(0, 5))
-packed__.set(54, "TopLeftRadius", UDim.new(0, 5))
-packed__.set(54, "TopRightRadius", UDim.new(0, 5))
-packed__.set(55, "Name", "UIListLayout")
-packed__.set(55, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(55, "Padding", UDim.new(0, 3))
-packed__.set(55, "VerticalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(55, "FillDirection", Enum.FillDirection.Horizontal)
-packed__.set(55, "SortOrder", Enum.SortOrder.LayoutOrder)
-packed__.set(55, "VerticalAlignment", Enum.VerticalAlignment.Center)
-packed__.set(56, "Name", "UIPadding")
-packed__.set(56, "PaddingBottom", UDim.new(0, 1))
-packed__.set(56, "PaddingLeft", UDim.new(0, 1))
-packed__.set(56, "PaddingRight", UDim.new(0, 1))
-packed__.set(56, "PaddingTop", UDim.new(0, 1))
-packed__.set(57, "Name", "CloseButton")
-packed__.set(57, "ImageTransparency", 1)
-packed__.set(57, "BackgroundColor", BrickColor.new(1003))
-packed__.set(57, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(54, "BackgroundTransparency", 1)
+packed__.set(54, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(54, "Size", UDim2.new(0, 12, 0, 12))
+packed__.set(55, "Name", "Body")
+packed__.set(55, "BackgroundColor", BrickColor.new(1001))
+packed__.set(55, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(55, "BorderSizePixel", 0)
+packed__.set(55, "Position", UDim2.new(0, 0, 0.44999998807907104, 0))
+packed__.set(55, "Size", UDim2.new(1, 0, 0.55000001192092896, 0))
+packed__.set(55, "ZIndex", 2)
+packed__.set(56, "Name", "UICorner")
+packed__.set(56, "BottomLeftRadius", UDim.new(0, 2))
+packed__.set(56, "BottomRightRadius", UDim.new(0, 2))
+packed__.set(56, "CornerRadius", UDim.new(0, 2))
+packed__.set(56, "TopLeftRadius", UDim.new(0, 2))
+packed__.set(56, "TopRightRadius", UDim.new(0, 2))
+packed__.set(57, "Name", "ShackleClosed")
 packed__.set(57, "BackgroundTransparency", 1)
-packed__.set(57, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(57, "BorderSizePixel", 0)
-packed__.set(57, "LayoutOrder", 1)
-packed__.set(57, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(58, "Name", "ImageLabel")
-packed__.set(58, "Image", "rbxassetid://103344771690872")
-packed__.set(58, "ImageContent", Content.fromUri("rbxassetid://103344771690872"))
-packed__.set(58, "AnchorPoint", Vector2.new(0.5, 0.5))
-packed__.set(58, "BackgroundColor", BrickColor.new(1001))
-packed__.set(58, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(57, "BorderColor3", Color3.new(1, 1, 1))
+packed__.set(57, "BorderSizePixel", 2)
+packed__.set(57, "Position", UDim2.new(0.2199999988079071, 0, 0, 0))
+packed__.set(57, "Size", UDim2.new(0.56000000238418579, 0, 0.60000002384185791, 0))
+packed__.set(58, "Name", "UICorner")
+packed__.set(58, "BottomLeftRadius", UDim.new(0, 3))
+packed__.set(58, "BottomRightRadius", UDim.new(0, 3))
+packed__.set(58, "CornerRadius", UDim.new(0, 3))
+packed__.set(58, "TopLeftRadius", UDim.new(0, 3))
+packed__.set(58, "TopRightRadius", UDim.new(0, 3))
+packed__.set(59, "Name", "ShackleOpen")
+packed__.set(59, "BackgroundTransparency", 1)
+packed__.set(59, "BorderColor3", Color3.new(1, 1, 1))
+packed__.set(59, "BorderSizePixel", 2)
 task.wait()
-packed__.set(58, "BackgroundTransparency", 1)
-packed__.set(58, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(58, "BorderSizePixel", 0)
-packed__.set(58, "Position", UDim2.new(0.5, 0, 0.5, 0))
-packed__.set(58, "Size", UDim2.new(0.75, 0, 0.75, 0))
-packed__.set(59, "Name", "UIAspectRatioConstraint")
-packed__.set(60, "Name", "UIPadding")
-packed__.set(60, "PaddingBottom", UDim.new(0, 5))
-packed__.set(60, "PaddingLeft", UDim.new(0, 5))
-packed__.set(60, "PaddingRight", UDim.new(0, 5))
-packed__.set(60, "PaddingTop", UDim.new(0, 5))
-packed__.set(61, "Name", "UIListLayout")
-packed__.set(61, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(61, "Padding", UDim.new(0, 2))
-packed__.set(61, "VerticalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(61, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
-packed__.set(61, "SortOrder", Enum.SortOrder.LayoutOrder)
-packed__.set(62, "Name", "Frame")
-packed__.set(62, "BackgroundColor", BrickColor.new(1001))
-packed__.set(62, "BackgroundColor3", Color3.new(1, 1, 1))
-packed__.set(62, "BackgroundTransparency", 1)
-packed__.set(62, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(62, "BorderSizePixel", 0)
-packed__.set(62, "ClipsDescendants", true)
-packed__.set(62, "Size", UDim2.new(1, 0, 1, -17))
-packed__.set(63, "Name", "UIListLayout")
-packed__.set(63, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(63, "Padding", UDim.new(0, 5))
-packed__.set(63, "VerticalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(63, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
-packed__.set(63, "SortOrder", Enum.SortOrder.LayoutOrder)
-packed__.set(63, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(59, "Position", UDim2.new(0.41999998688697815, 0, 0, 0))
+packed__.set(59, "Size", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(59, "Visible", false)
+packed__.set(60, "Name", "UICorner")
+packed__.set(60, "BottomLeftRadius", UDim.new(0, 3))
+packed__.set(60, "BottomRightRadius", UDim.new(0, 3))
+packed__.set(60, "CornerRadius", UDim.new(0, 3))
+packed__.set(60, "TopLeftRadius", UDim.new(0, 3))
+packed__.set(60, "TopRightRadius", UDim.new(0, 3))
+packed__.set(61, "Name", "IconImage")
+packed__.set(61, "ScaleType", Enum.ScaleType.Fit)
+packed__.set(61, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(61, "BackgroundTransparency", 1)
+packed__.set(61, "BorderSizePixel", 0)
+packed__.set(61, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(61, "Size", UDim2.new(0, 12, 0, 12))
+packed__.set(61, "Visible", false)
+packed__.set(61, "ZIndex", 2)
+packed__.set(62, "Name", "IconPainter")
+packed__.set(63, "Name", "MainMenu")
+packed__.set(64, "Name", "MenuContent")
+packed__.set(64, "BackgroundTransparency", 1)
+packed__.set(64, "BorderSizePixel", 0)
+packed__.set(64, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(65, "Name", "MenuLayout")
+packed__.set(65, "Padding", UDim.new(0, 6))
+packed__.set(65, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
+packed__.set(65, "SortOrder", Enum.SortOrder.LayoutOrder)
+packed__.set(65, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(66, "Name", "Catalog")
+packed__.set(66, "ImageTransparency", 1)
+packed__.set(66, "AutoButtonColor", false)
 task.wait()
-packed__.set(64, "Name", "UIShadow")
-packed__.set(64, "BlurRadius", UDim.new(0, 30))
-packed__.set(64, "Offset", UDim2.new(0, 5, 0, 5))
-packed__.set(64, "Spread", UDim2.new(0, 10, 0, 10))
-packed__.set(65, "Name", "WindowScale")
-packed__.set(66, "Name", "LockButtonTemplate")
-packed__.set(66, "BackgroundColor", BrickColor.new(1003))
-packed__.set(66, "BackgroundColor3", Color3.new(0, 0, 0))
-packed__.set(66, "BackgroundTransparency", 1)
-packed__.set(66, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(66, "BackgroundColor", BrickColor.new(26))
+packed__.set(66, "BackgroundColor3", Color3.new(0.12549020349979401, 0.16470588743686676, 0.18039216101169586))
 packed__.set(66, "BorderSizePixel", 0)
-packed__.set(66, "LayoutOrder", 5)
-packed__.set(66, "Size", UDim2.new(0, 30, 1, 0))
-packed__.set(66, "Visible", false)
+packed__.set(66, "LayoutOrder", 1)
+packed__.set(66, "Size", UDim2.new(0, 44, 0, 44))
 packed__.set(67, "Name", "UICorner")
-packed__.set(68, "Name", "UIAspectRatioConstraint")
+packed__.set(67, "BottomLeftRadius", UDim.new(0, 10))
+packed__.set(67, "BottomRightRadius", UDim.new(0, 10))
+packed__.set(67, "CornerRadius", UDim.new(0, 10))
+packed__.set(67, "TopLeftRadius", UDim.new(0, 10))
+packed__.set(67, "TopRightRadius", UDim.new(0, 10))
+packed__.set(68, "Name", "Border")
+packed__.set(68, "ApplyStrokeMode", Enum.ApplyStrokeMode.Border)
+packed__.set(68, "Color", Color3.new(1, 1, 1))
+packed__.set(68, "Transparency", 0.72000002861022949)
 packed__.set(69, "Name", "Icon")
+packed__.set(69, "ImageColor3", Color3.new(0.92941176891326904, 0.94901961088180542, 0.93725490570068359))
 packed__.set(69, "AnchorPoint", Vector2.new(0.5, 0.5))
 packed__.set(69, "BackgroundTransparency", 1)
+packed__.set(69, "BorderSizePixel", 0)
+packed__.set(69, "Interactable", false)
 packed__.set(69, "Position", UDim2.new(0.5, 0, 0.5, 0))
-packed__.set(69, "Size", UDim2.new(0, 12, 0, 12))
-packed__.set(70, "Name", "Body")
-packed__.set(70, "BackgroundColor", BrickColor.new(1001))
-packed__.set(70, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(69, "Size", UDim2.new(0, 19, 0, 19))
+packed__.set(69, "Visible", false)
+packed__.set(69, "ZIndex", 2)
+packed__.set(70, "Name", "Tools")
+packed__.set(70, "ImageTransparency", 1)
+packed__.set(70, "AutoButtonColor", false)
+packed__.set(70, "BackgroundColor", BrickColor.new(26))
+packed__.set(70, "BackgroundColor3", Color3.new(0.12549020349979401, 0.16470588743686676, 0.18039216101169586))
 packed__.set(70, "BorderSizePixel", 0)
-packed__.set(70, "Position", UDim2.new(0, 0, 0.44999998807907104, 0))
-packed__.set(70, "Size", UDim2.new(1, 0, 0.55000001192092896, 0))
-packed__.set(70, "ZIndex", 2)
+packed__.set(70, "LayoutOrder", 2)
+task.wait()
+packed__.set(70, "Size", UDim2.new(0, 44, 0, 44))
 packed__.set(71, "Name", "UICorner")
-packed__.set(71, "BottomLeftRadius", UDim.new(0, 2))
-packed__.set(71, "BottomRightRadius", UDim.new(0, 2))
-packed__.set(71, "CornerRadius", UDim.new(0, 2))
-task.wait()
-packed__.set(71, "TopLeftRadius", UDim.new(0, 2))
-packed__.set(71, "TopRightRadius", UDim.new(0, 2))
-packed__.set(72, "Name", "ShackleClosed")
-packed__.set(72, "BackgroundTransparency", 1)
-packed__.set(72, "BorderColor3", Color3.new(1, 1, 1))
-packed__.set(72, "BorderSizePixel", 2)
-packed__.set(72, "Position", UDim2.new(0.2199999988079071, 0, 0, 0))
-packed__.set(72, "Size", UDim2.new(0.56000000238418579, 0, 0.60000002384185791, 0))
-packed__.set(73, "Name", "UICorner")
-packed__.set(73, "BottomLeftRadius", UDim.new(0, 3))
-packed__.set(73, "BottomRightRadius", UDim.new(0, 3))
-packed__.set(73, "CornerRadius", UDim.new(0, 3))
-packed__.set(73, "TopLeftRadius", UDim.new(0, 3))
-packed__.set(73, "TopRightRadius", UDim.new(0, 3))
-packed__.set(74, "Name", "ShackleOpen")
-packed__.set(74, "BackgroundTransparency", 1)
-packed__.set(74, "BorderColor3", Color3.new(1, 1, 1))
-packed__.set(74, "BorderSizePixel", 2)
-packed__.set(74, "Position", UDim2.new(0.41999998688697815, 0, 0, 0))
-packed__.set(74, "Size", UDim2.new(0.5, 0, 0.5, 0))
-packed__.set(74, "Visible", false)
+packed__.set(71, "BottomLeftRadius", UDim.new(0, 10))
+packed__.set(71, "BottomRightRadius", UDim.new(0, 10))
+packed__.set(71, "CornerRadius", UDim.new(0, 10))
+packed__.set(71, "TopLeftRadius", UDim.new(0, 10))
+packed__.set(71, "TopRightRadius", UDim.new(0, 10))
+packed__.set(72, "Name", "Border")
+packed__.set(72, "ApplyStrokeMode", Enum.ApplyStrokeMode.Border)
+packed__.set(72, "Color", Color3.new(1, 1, 1))
+packed__.set(72, "Transparency", 0.72000002861022949)
+packed__.set(73, "Name", "Icon")
+packed__.set(73, "ImageColor3", Color3.new(0.92941176891326904, 0.94901961088180542, 0.93725490570068359))
+packed__.set(73, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(73, "BackgroundTransparency", 1)
+packed__.set(73, "BorderSizePixel", 0)
+packed__.set(73, "Interactable", false)
+packed__.set(73, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(73, "Size", UDim2.new(0, 19, 0, 19))
+packed__.set(73, "Visible", false)
+packed__.set(73, "ZIndex", 2)
+packed__.set(74, "Name", "Extras")
+packed__.set(74, "ImageTransparency", 1)
+packed__.set(74, "AutoButtonColor", false)
+packed__.set(74, "BackgroundColor", BrickColor.new(26))
+packed__.set(74, "BackgroundColor3", Color3.new(0.12549020349979401, 0.16470588743686676, 0.18039216101169586))
+packed__.set(74, "BorderSizePixel", 0)
+packed__.set(74, "LayoutOrder", 3)
+packed__.set(74, "Size", UDim2.new(0, 44, 0, 44))
 packed__.set(75, "Name", "UICorner")
-packed__.set(75, "BottomLeftRadius", UDim.new(0, 3))
-packed__.set(75, "BottomRightRadius", UDim.new(0, 3))
-packed__.set(75, "CornerRadius", UDim.new(0, 3))
-packed__.set(75, "TopLeftRadius", UDim.new(0, 3))
-packed__.set(75, "TopRightRadius", UDim.new(0, 3))
-packed__.set(76, "Name", "IconImage")
-packed__.set(76, "ScaleType", Enum.ScaleType.Fit)
-packed__.set(76, "AnchorPoint", Vector2.new(0.5, 0.5))
-packed__.set(76, "BackgroundTransparency", 1)
-packed__.set(76, "BorderSizePixel", 0)
+packed__.set(75, "BottomLeftRadius", UDim.new(0, 10))
+packed__.set(75, "BottomRightRadius", UDim.new(0, 10))
 task.wait()
-packed__.set(76, "Position", UDim2.new(0.5, 0, 0.5, 0))
-packed__.set(76, "Size", UDim2.new(0, 12, 0, 12))
-packed__.set(76, "Visible", false)
-packed__.set(76, "ZIndex", 2)
-packed__.set(77, "Name", "IconPainter")
-packed__.set(78, "Name", "UIFuncs")
-packed__.set(79, "Name", "UIFuncsScreenGui")
-packed__.set(79, "ClipToDeviceSafeArea", false)
-packed__.set(79, "DisplayOrder", 999999999)
-packed__.set(79, "SafeAreaCompatibility", Enum.SafeAreaCompatibility.None)
-packed__.set(79, "ResetOnSpawn", false)
-packed__.set(80, "Name", "ExtraInformation")
-packed__.set(80, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal))
-packed__.set(80, "RichText", true)
-packed__.set(80, "Text", "adadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfjaadadjklñsfja")
-packed__.set(80, "TextColor", BrickColor.new(1001))
-packed__.set(80, "TextColor3", Color3.new(1, 1, 1))
-packed__.set(80, "TextSize", 25)
-packed__.set(80, "TextWrapped", true)
-packed__.set(80, "TextXAlignment", Enum.TextXAlignment.Left)
-packed__.set(80, "TextYAlignment", Enum.TextYAlignment.Top)
-packed__.set(80, "AutomaticSize", Enum.AutomaticSize.X)
-packed__.set(80, "BackgroundColor", BrickColor.new(1001))
-packed__.set(80, "BackgroundColor3", Color3.new(1, 1, 1))
-packed__.set(80, "BackgroundTransparency", 1)
-packed__.set(80, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(80, "BorderSizePixel", 0)
-packed__.set(80, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(80, "Visible", false)
-packed__.set(80, "ZIndex", 999999999)
-packed__.set(81, "Name", "UIStroke")
-packed__.set(82, "Name", "ExampleResizerButton")
+packed__.set(75, "CornerRadius", UDim.new(0, 10))
+packed__.set(75, "TopLeftRadius", UDim.new(0, 10))
+packed__.set(75, "TopRightRadius", UDim.new(0, 10))
+packed__.set(76, "Name", "Border")
+packed__.set(76, "ApplyStrokeMode", Enum.ApplyStrokeMode.Border)
+packed__.set(76, "Color", Color3.new(1, 1, 1))
+packed__.set(76, "Transparency", 0.72000002861022949)
+packed__.set(77, "Name", "Icon")
+packed__.set(77, "ImageColor3", Color3.new(0.92941176891326904, 0.94901961088180542, 0.93725490570068359))
+packed__.set(77, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(77, "BackgroundTransparency", 1)
+packed__.set(77, "BorderSizePixel", 0)
+packed__.set(77, "Interactable", false)
+packed__.set(77, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(77, "Size", UDim2.new(0, 19, 0, 19))
+packed__.set(77, "Visible", false)
+packed__.set(77, "ZIndex", 2)
+packed__.set(78, "Name", "Settings")
+packed__.set(78, "ImageTransparency", 1)
+packed__.set(78, "AutoButtonColor", false)
+packed__.set(78, "BackgroundColor", BrickColor.new(26))
+packed__.set(78, "BackgroundColor3", Color3.new(0.12549020349979401, 0.16470588743686676, 0.18039216101169586))
+packed__.set(78, "BorderSizePixel", 0)
+packed__.set(78, "LayoutOrder", 4)
+packed__.set(78, "Size", UDim2.new(0, 44, 0, 44))
+packed__.set(79, "Name", "UICorner")
+packed__.set(79, "BottomLeftRadius", UDim.new(0, 10))
+packed__.set(79, "BottomRightRadius", UDim.new(0, 10))
+packed__.set(79, "CornerRadius", UDim.new(0, 10))
+packed__.set(79, "TopLeftRadius", UDim.new(0, 10))
+packed__.set(79, "TopRightRadius", UDim.new(0, 10))
+packed__.set(80, "Name", "Border")
 task.wait()
-packed__.set(82, "Image", "rbxasset://textures/ui/GuiImagePlaceholder.png")
-packed__.set(82, "ImageContent", Content.fromUri("rbxasset://textures/ui/GuiImagePlaceholder.png"))
-packed__.set(82, "ImageTransparency", 1)
-packed__.set(82, "BackgroundColor", BrickColor.new(1003))
-packed__.set(82, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(80, "ApplyStrokeMode", Enum.ApplyStrokeMode.Border)
+packed__.set(80, "Color", Color3.new(1, 1, 1))
+packed__.set(80, "Transparency", 0.72000002861022949)
+packed__.set(81, "Name", "Icon")
+packed__.set(81, "ImageColor3", Color3.new(0.92941176891326904, 0.94901961088180542, 0.93725490570068359))
+packed__.set(81, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(81, "BackgroundTransparency", 1)
+packed__.set(81, "BorderSizePixel", 0)
+packed__.set(81, "Interactable", false)
+packed__.set(81, "Position", UDim2.new(0.5, 0, 0.5, 0))
+packed__.set(81, "Size", UDim2.new(0, 19, 0, 19))
+packed__.set(81, "Visible", false)
+packed__.set(81, "ZIndex", 2)
+packed__.set(82, "Name", "WindowContent")
 packed__.set(82, "BackgroundTransparency", 1)
-packed__.set(82, "BorderColor3", Color3.new(0, 0, 0))
 packed__.set(82, "BorderSizePixel", 0)
-packed__.set(82, "Position", UDim2.new(0.41340294480323792, 0, 0.55885851383209229, 0))
-packed__.set(82, "Size", UDim2.new(0, 100, 0, 100))
-packed__.set(82, "ZIndex", 999999999)
-packed__.set(83, "Name", "GetExampleFunc")
-packed__.set(84, "Name", "AllDataShared")
-packed__.set(85, "Name", "Janitor")
-packed__.set(86, "Name", "SaveFramesData")
-packed__.set(87, "Name", "UniqueIdCreator")
-packed__.set(88, "Name", "TableModule")
-packed__.set(89, "Name", "MultiFind")
-packed__.set(90, "Name", "IconData")
-packed__.set(91, "Name", "Bindables")
-packed__.set(92, "Name", "Events")
-packed__.set(93, "Name", "Notify")
-packed__.set(94, "Name", "CustomConsoleFuncs")
-packed__.set(95, "Name", "Functions")
-packed__.set(96, "Name", "DataSaver")
-packed__.set(97, "Name", "DataID")
-packed__.set(97, "Value", "MapStealer")
-packed__.set(98, "Name", "CustomConsoleFuncs")
-packed__.set(99, "Name", "WaitPerWorking")
-packed__.set(100, "Name", "WaitPerTime")
-packed__.set(101, "Name", "SchedulerSystem")
-packed__.set(102, "Name", "NetworkController")
+packed__.set(82, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(83, "Name", "Placeholder")
+packed__.set(83, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.SemiBold, Enum.FontStyle.Normal))
+packed__.set(83, "Text", "Próximamente")
+packed__.set(83, "TextColor", BrickColor.new(40))
+packed__.set(83, "TextColor3", Color3.new(0.92156863212585449, 0.94117647409439087, 0.92549020051956177))
+packed__.set(83, "TextSize", 12)
+packed__.set(83, "TextTransparency", 0.20000000298023224)
+packed__.set(83, "TextWrapped", true)
+packed__.set(83, "BackgroundTransparency", 1)
+packed__.set(83, "BorderSizePixel", 0)
+packed__.set(83, "Interactable", false)
+packed__.set(83, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(84, "Name", "Body")
+packed__.set(84, "BackgroundTransparency", 1)
+packed__.set(84, "BorderSizePixel", 0)
 task.wait()
-packed__.set(103, "Name", "Notification")
-packed__.set(104, "Name", "NotificationScreenGui")
-packed__.set(104, "ClipToDeviceSafeArea", false)
-packed__.set(104, "DisplayOrder", 999999990)
-packed__.set(104, "IgnoreGuiInset", true)
-packed__.set(104, "ScreenInsets", Enum.ScreenInsets.DeviceSafeInsets)
-packed__.set(104, "ResetOnSpawn", false)
-packed__.set(104, "ZIndexBehavior", Enum.ZIndexBehavior.Sibling)
-packed__.set(105, "Name", "NotificationContainer")
-packed__.set(105, "BackgroundColor", BrickColor.new(1001))
-packed__.set(105, "BackgroundColor3", Color3.new(0.97254908084869385, 0.97254908084869385, 0.97254908084869385))
-packed__.set(105, "BackgroundTransparency", 1)
-packed__.set(105, "BorderColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
-packed__.set(105, "BorderSizePixel", 0)
-packed__.set(105, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(105, "ZIndex", 999999990)
-packed__.set(106, "Name", "UIListLayout")
-packed__.set(106, "Padding", UDim.new(0, 5))
-packed__.set(106, "Wraps", true)
-packed__.set(106, "HorizontalAlignment", Enum.HorizontalAlignment.Right)
-packed__.set(106, "VerticalAlignment", Enum.VerticalAlignment.Bottom)
-packed__.set(107, "Name", "UIPadding")
-packed__.set(107, "PaddingBottom", UDim.new(0, 25))
-packed__.set(107, "PaddingLeft", UDim.new(0, 5))
-packed__.set(107, "PaddingRight", UDim.new(0, 25))
-packed__.set(107, "PaddingTop", UDim.new(0, 5))
-packed__.set(108, "Name", "NotificationExample")
-packed__.set(108, "BackgroundColor", BrickColor.new(1003))
-packed__.set(108, "BackgroundColor3", Color3.new(0, 0, 0))
-packed__.set(108, "BackgroundTransparency", 0.60000002384185791)
-packed__.set(108, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(108, "BorderSizePixel", 0)
+packed__.set(84, "Interactable", false)
+packed__.set(84, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(84, "ZIndex", 2)
+packed__.set(85, "Name", "UIFuncs")
+packed__.set(86, "Name", "UIFuncsScreenGui")
+packed__.set(86, "ClipToDeviceSafeArea", false)
+packed__.set(86, "DisplayOrder", 999999999)
+packed__.set(86, "SafeAreaCompatibility", Enum.SafeAreaCompatibility.None)
+packed__.set(86, "ResetOnSpawn", false)
+packed__.set(87, "Name", "ExampleResizerButton")
+packed__.set(87, "Image", "rbxasset://textures/ui/GuiImagePlaceholder.png")
+packed__.set(87, "ImageContent", Content.fromUri("rbxasset://textures/ui/GuiImagePlaceholder.png"))
+packed__.set(87, "ImageTransparency", 1)
+packed__.set(87, "BackgroundColor", BrickColor.new(1003))
+packed__.set(87, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(87, "BackgroundTransparency", 1)
+packed__.set(87, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(87, "BorderSizePixel", 0)
+packed__.set(87, "Position", UDim2.new(0.41340294480323792, 0, 0.55885851383209229, 0))
+packed__.set(87, "Size", UDim2.new(0, 100, 0, 100))
+packed__.set(87, "ZIndex", 999999999)
+packed__.set(88, "Name", "ExtraInformation")
+packed__.set(88, "AutomaticSize", Enum.AutomaticSize.XY)
+packed__.set(88, "BackgroundColor", BrickColor.new(1003))
+packed__.set(88, "BackgroundColor3", Color3.new(0.031372550874948502, 0.047058824449777603, 0.054901961237192154))
+packed__.set(88, "BackgroundTransparency", 0.029999999329447746)
+packed__.set(88, "BorderSizePixel", 0)
+packed__.set(88, "Interactable", false)
+packed__.set(88, "Visible", false)
+packed__.set(88, "ZIndex", 999999999)
+packed__.set(89, "Name", "UICorner")
+packed__.set(89, "BottomLeftRadius", UDim.new(0, 7))
 task.wait()
-packed__.set(108, "LayoutOrder", 157)
-packed__.set(108, "Size", UDim2.new(0, 300, 0, 50))
-packed__.set(109, "Name", "Frame")
-packed__.set(109, "BackgroundColor", BrickColor.new(1001))
-packed__.set(109, "BackgroundColor3", Color3.new(1, 1, 1))
-packed__.set(109, "BackgroundTransparency", 14)
-packed__.set(109, "BorderColor3", Color3.new(0, 0, 0))
-packed__.set(109, "BorderSizePixel", 0)
-packed__.set(109, "Size", UDim2.new(1, 0, 1, 0))
-packed__.set(110, "Name", "UIPadding")
-packed__.set(110, "PaddingBottom", UDim.new(0, 6))
-packed__.set(110, "PaddingLeft", UDim.new(0, 6))
-packed__.set(110, "PaddingRight", UDim.new(0, 6))
-packed__.set(110, "PaddingTop", UDim.new(0, 6))
-packed__.set(111, "Name", "ImageLabel")
-packed__.set(111, "Image", "rbxassetid://11401835376")
-packed__.set(111, "ImageContent", Content.fromUri("rbxassetid://11401835376"))
-packed__.set(111, "BackgroundColor", BrickColor.new(1003))
-packed__.set(111, "BackgroundColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
-packed__.set(111, "BackgroundTransparency", 0.60000002384185791)
-packed__.set(111, "BorderColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
-packed__.set(111, "BorderSizePixel", 0)
-packed__.set(111, "Size", UDim2.new(0, 100, 1, 0))
-packed__.set(112, "Name", "UIAspectRatioConstraint")
-packed__.set(113, "Name", "UICorner")
-packed__.set(114, "Name", "TextLabel")
-packed__.set(114, "Text", "Instances converted into piggy data")
-packed__.set(114, "TextColor", BrickColor.new(1001))
-packed__.set(114, "TextColor3", Color3.new(0.97254908084869385, 0.97254908084869385, 0.97254908084869385))
-packed__.set(114, "TextScaled", true)
-packed__.set(114, "TextTransparency", 0.60000002384185791)
-packed__.set(114, "TextWrapped", true)
+packed__.set(89, "BottomRightRadius", UDim.new(0, 7))
+packed__.set(89, "CornerRadius", UDim.new(0, 7))
+packed__.set(89, "TopLeftRadius", UDim.new(0, 7))
+packed__.set(89, "TopRightRadius", UDim.new(0, 7))
+packed__.set(90, "Name", "UIStroke")
+packed__.set(90, "ApplyStrokeMode", Enum.ApplyStrokeMode.Border)
+packed__.set(90, "Color", Color3.new(0.91372549533843994, 0.70588237047195435, 0.29803922772407532))
+packed__.set(90, "Transparency", 0.5)
+packed__.set(91, "Name", "UIPadding")
+packed__.set(91, "PaddingBottom", UDim.new(0, 5))
+packed__.set(91, "PaddingLeft", UDim.new(0, 8))
+packed__.set(91, "PaddingRight", UDim.new(0, 8))
+packed__.set(91, "PaddingTop", UDim.new(0, 5))
+packed__.set(92, "Name", "UIListLayout")
+packed__.set(92, "Padding", UDim.new(0, 6))
+packed__.set(92, "FillDirection", Enum.FillDirection.Horizontal)
+packed__.set(92, "SortOrder", Enum.SortOrder.LayoutOrder)
+packed__.set(92, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(93, "Name", "Label")
+packed__.set(93, "FontFace", Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.SemiBold, Enum.FontStyle.Normal))
+packed__.set(93, "Text", "")
+packed__.set(93, "TextColor", BrickColor.new(40))
+packed__.set(93, "TextColor3", Color3.new(0.92941176891326904, 0.94901961088180542, 0.93725490570068359))
+packed__.set(93, "TextSize", 12)
+packed__.set(93, "TextWrapped", true)
+packed__.set(93, "TextXAlignment", Enum.TextXAlignment.Left)
+packed__.set(93, "TextYAlignment", Enum.TextYAlignment.Top)
+packed__.set(93, "AutomaticSize", Enum.AutomaticSize.Y)
+packed__.set(93, "BackgroundTransparency", 1)
+packed__.set(93, "Interactable", false)
+packed__.set(93, "LayoutOrder", 1)
+packed__.set(94, "Name", "Shortcut")
 task.wait()
-packed__.set(114, "BackgroundColor", BrickColor.new(1003))
-packed__.set(114, "BackgroundColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
-packed__.set(114, "BackgroundTransparency", 0.60000002384185791)
-packed__.set(114, "BorderColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
-packed__.set(114, "BorderSizePixel", 0)
-packed__.set(114, "LayoutOrder", 1)
-packed__.set(114, "Size", UDim2.new(0, 100, 1, 0))
-packed__.set(115, "Name", "UICorner")
-packed__.set(116, "Name", "UIListLayout")
-packed__.set(116, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
-packed__.set(116, "Padding", UDim.new(0, 6))
-packed__.set(116, "FillDirection", Enum.FillDirection.Horizontal)
-packed__.set(116, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
-packed__.set(116, "SortOrder", Enum.SortOrder.LayoutOrder)
-packed__.set(116, "VerticalAlignment", Enum.VerticalAlignment.Center)
-packed__.set(117, "Name", "UICorner")
-packed__.set(118, "Name", "Close")
-packed__.set(118, "Image", "rbxassetid://109757326745560")
-packed__.set(118, "ImageContent", Content.fromUri("rbxassetid://109757326745560"))
-packed__.set(118, "AnchorPoint", Vector2.new(0.5, 0.5))
-packed__.set(118, "BackgroundColor", BrickColor.new(1003))
-packed__.set(118, "BackgroundColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
-packed__.set(118, "BackgroundTransparency", 0.60000002384185791)
-packed__.set(118, "BorderColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
-packed__.set(118, "BorderSizePixel", 0)
-packed__.set(118, "Position", UDim2.new(1, 0, 0, 0))
-packed__.set(118, "Size", UDim2.new(0, 20, 0, 20))
-packed__.set(119, "Name", "UICorner")
-packed__.set(120, "Name", "UIShadow")
-packed__.set(120, "BlurRadius", UDim.new(0, 15))
-packed__.set(120, "Color", Color3.new(1, 1, 1))
-packed__.set(120, "Spread", UDim2.new(0, 15, 0, 15))
+packed__.set(94, "FontFace", Font.new("rbxasset://fonts/families/Inconsolata.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal))
+packed__.set(94, "Text", "")
+packed__.set(94, "TextColor", BrickColor.new(121))
+packed__.set(94, "TextColor3", Color3.new(0.91372549533843994, 0.70588237047195435, 0.29803922772407532))
+packed__.set(94, "TextSize", 10)
+packed__.set(94, "AutomaticSize", Enum.AutomaticSize.X)
+packed__.set(94, "BackgroundColor", BrickColor.new(121))
+packed__.set(94, "BackgroundColor3", Color3.new(0.91372549533843994, 0.70588237047195435, 0.29803922772407532))
+packed__.set(94, "BackgroundTransparency", 0.86000001430511475)
+packed__.set(94, "BorderSizePixel", 0)
+packed__.set(94, "Interactable", false)
+packed__.set(94, "LayoutOrder", 2)
+packed__.set(94, "Size", UDim2.new(0, 0, 0, 16))
+packed__.set(94, "Visible", false)
+packed__.set(95, "Name", "UICorner")
+packed__.set(95, "BottomLeftRadius", UDim.new(0, 4))
+packed__.set(95, "BottomRightRadius", UDim.new(0, 4))
+packed__.set(95, "CornerRadius", UDim.new(0, 4))
+packed__.set(95, "TopLeftRadius", UDim.new(0, 4))
+packed__.set(95, "TopRightRadius", UDim.new(0, 4))
+packed__.set(96, "Name", "UIStroke")
+packed__.set(96, "ApplyStrokeMode", Enum.ApplyStrokeMode.Border)
+packed__.set(96, "Color", Color3.new(0.91372549533843994, 0.70588237047195435, 0.29803922772407532))
+packed__.set(96, "Transparency", 0.57999998331069946)
+packed__.set(97, "Name", "GetExampleFunc")
+packed__.set(98, "Name", "AllDataShared")
+packed__.set(99, "Name", "Janitor")
+packed__.set(100, "Name", "SaveFramesData")
+packed__.set(101, "Name", "UniqueIdCreator")
+packed__.set(102, "Name", "TableModule")
+packed__.set(103, "Name", "MultiFind")
+packed__.set(104, "Name", "IconData")
 task.wait()
-packed__.set(120, "Transparency", 0.89999997615814209)
-packed__.set(121, "Name", "SafeModeConfig")
-packed__.set(122, "Name", "JsonEncoder")
-packed__.set(123, "Name", "WaitForAll")
-packed__.set(124, "Name", "variableToString")
-packed__.set(125, "Name", "SoundModule")
+packed__.set(105, "Name", "Bindables")
+packed__.set(106, "Name", "Events")
+packed__.set(107, "Name", "Notify")
+packed__.set(108, "Name", "CustomConsoleFuncs")
+packed__.set(109, "Name", "Functions")
+packed__.set(110, "Name", "DataSaver")
+packed__.set(111, "Name", "DataID")
+packed__.set(111, "Value", "MapStealer")
+packed__.set(112, "Name", "CustomConsoleFuncs")
+packed__.set(113, "Name", "WaitPerWorking")
+packed__.set(114, "Name", "WaitPerTime")
+packed__.set(115, "Name", "SchedulerSystem")
+packed__.set(116, "Name", "NetworkController")
+packed__.set(117, "Name", "Notification")
+packed__.set(118, "Name", "NotificationScreenGui")
+packed__.set(118, "ClipToDeviceSafeArea", false)
+packed__.set(118, "DisplayOrder", 999999990)
+packed__.set(118, "IgnoreGuiInset", true)
+packed__.set(118, "ScreenInsets", Enum.ScreenInsets.DeviceSafeInsets)
+packed__.set(118, "ResetOnSpawn", false)
+packed__.set(118, "ZIndexBehavior", Enum.ZIndexBehavior.Sibling)
+packed__.set(119, "Name", "NotificationContainer")
+packed__.set(119, "BackgroundColor", BrickColor.new(1001))
+packed__.set(119, "BackgroundColor3", Color3.new(0.97254908084869385, 0.97254908084869385, 0.97254908084869385))
+packed__.set(119, "BackgroundTransparency", 1)
+packed__.set(119, "BorderColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
+packed__.set(119, "BorderSizePixel", 0)
+packed__.set(119, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(119, "ZIndex", 999999990)
+packed__.set(120, "Name", "UIListLayout")
+packed__.set(120, "Padding", UDim.new(0, 5))
+packed__.set(120, "Wraps", true)
+task.wait()
+packed__.set(120, "HorizontalAlignment", Enum.HorizontalAlignment.Right)
+packed__.set(120, "VerticalAlignment", Enum.VerticalAlignment.Bottom)
+packed__.set(121, "Name", "UIPadding")
+packed__.set(121, "PaddingBottom", UDim.new(0, 25))
+packed__.set(121, "PaddingLeft", UDim.new(0, 5))
+packed__.set(121, "PaddingRight", UDim.new(0, 25))
+packed__.set(121, "PaddingTop", UDim.new(0, 5))
+packed__.set(122, "Name", "NotificationExample")
+packed__.set(122, "BackgroundColor", BrickColor.new(1003))
+packed__.set(122, "BackgroundColor3", Color3.new(0, 0, 0))
+packed__.set(122, "BackgroundTransparency", 0.60000002384185791)
+packed__.set(122, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(122, "BorderSizePixel", 0)
+packed__.set(122, "LayoutOrder", 157)
+packed__.set(122, "Size", UDim2.new(0, 300, 0, 50))
+packed__.set(123, "Name", "Frame")
+packed__.set(123, "BackgroundColor", BrickColor.new(1001))
+packed__.set(123, "BackgroundColor3", Color3.new(1, 1, 1))
+packed__.set(123, "BackgroundTransparency", 14)
+packed__.set(123, "BorderColor3", Color3.new(0, 0, 0))
+packed__.set(123, "BorderSizePixel", 0)
+packed__.set(123, "Size", UDim2.new(1, 0, 1, 0))
+packed__.set(124, "Name", "UIPadding")
+packed__.set(124, "PaddingBottom", UDim.new(0, 6))
+packed__.set(124, "PaddingLeft", UDim.new(0, 6))
+packed__.set(124, "PaddingRight", UDim.new(0, 6))
+packed__.set(124, "PaddingTop", UDim.new(0, 6))
+packed__.set(125, "Name", "ImageLabel")
+packed__.set(125, "Image", "rbxassetid://11401835376")
+packed__.set(125, "ImageContent", Content.fromUri("rbxassetid://11401835376"))
+packed__.set(125, "BackgroundColor", BrickColor.new(1003))
+packed__.set(125, "BackgroundColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
+task.wait()
+packed__.set(125, "BackgroundTransparency", 0.60000002384185791)
+packed__.set(125, "BorderColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
+packed__.set(125, "BorderSizePixel", 0)
+packed__.set(125, "Size", UDim2.new(0, 100, 1, 0))
+packed__.set(126, "Name", "UIAspectRatioConstraint")
+packed__.set(127, "Name", "UICorner")
+packed__.set(128, "Name", "TextLabel")
+packed__.set(128, "Text", "Instances converted into piggy data")
+packed__.set(128, "TextColor", BrickColor.new(1001))
+packed__.set(128, "TextColor3", Color3.new(0.97254908084869385, 0.97254908084869385, 0.97254908084869385))
+packed__.set(128, "TextScaled", true)
+packed__.set(128, "TextTransparency", 0.60000002384185791)
+packed__.set(128, "TextWrapped", true)
+packed__.set(128, "BackgroundColor", BrickColor.new(1003))
+packed__.set(128, "BackgroundColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
+packed__.set(128, "BackgroundTransparency", 0.60000002384185791)
+packed__.set(128, "BorderColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
+packed__.set(128, "BorderSizePixel", 0)
+packed__.set(128, "LayoutOrder", 1)
+packed__.set(128, "Size", UDim2.new(0, 100, 1, 0))
+packed__.set(129, "Name", "UICorner")
+packed__.set(130, "Name", "UIListLayout")
+packed__.set(130, "HorizontalFlex", Enum.UIFlexAlignment.Fill)
+packed__.set(130, "Padding", UDim.new(0, 6))
+packed__.set(130, "FillDirection", Enum.FillDirection.Horizontal)
+packed__.set(130, "HorizontalAlignment", Enum.HorizontalAlignment.Center)
+packed__.set(130, "SortOrder", Enum.SortOrder.LayoutOrder)
+packed__.set(130, "VerticalAlignment", Enum.VerticalAlignment.Center)
+packed__.set(131, "Name", "UICorner")
+packed__.set(132, "Name", "Close")
+packed__.set(132, "Image", "rbxassetid://109757326745560")
+packed__.set(132, "ImageContent", Content.fromUri("rbxassetid://109757326745560"))
+task.wait()
+packed__.set(132, "AnchorPoint", Vector2.new(0.5, 0.5))
+packed__.set(132, "BackgroundColor", BrickColor.new(1003))
+packed__.set(132, "BackgroundColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
+packed__.set(132, "BackgroundTransparency", 0.60000002384185791)
+packed__.set(132, "BorderColor3", Color3.new(0.066666670143604279, 0.066666670143604279, 0.066666670143604279))
+packed__.set(132, "BorderSizePixel", 0)
+packed__.set(132, "Position", UDim2.new(1, 0, 0, 0))
+packed__.set(132, "Size", UDim2.new(0, 20, 0, 20))
+packed__.set(133, "Name", "UICorner")
+packed__.set(134, "Name", "UIShadow")
+packed__.set(134, "BlurRadius", UDim.new(0, 15))
+packed__.set(134, "Color", Color3.new(1, 1, 1))
+packed__.set(134, "Spread", UDim2.new(0, 15, 0, 15))
+packed__.set(134, "Transparency", 0.89999997615814209)
+packed__.set(135, "Name", "SafeModeConfig")
+packed__.set(136, "Name", "JsonEncoder")
+packed__.set(137, "Name", "WaitForAll")
+packed__.set(138, "Name", "variableToString")
+packed__.set(139, "Name", "SoundModule")
 print("Iniciando jerarquía...")
 task.wait()
 packed__.instances[3].Parent = packed__.instances[2]
 packed__.instances[4].Parent = packed__.instances[3]
 packed__.instances[5].Parent = packed__.instances[3]
-packed__.instances[6].Parent = packed__.instances[3]
-packed__.instances[7].Parent = packed__.instances[3]
-packed__.instances[8].Parent = packed__.instances[3]
-packed__.instances[9].Parent = packed__.instances[3]
-packed__.instances[10].Parent = packed__.instances[2]
-packed__.instances[11].Parent = packed__.instances[10]
-packed__.instances[12].Parent = packed__.instances[10]
-packed__.instances[13].Parent = packed__.instances[2]
+packed__.instances[7].Parent = packed__.instances[6]
+packed__.instances[8].Parent = packed__.instances[7]
+packed__.instances[9].Parent = packed__.instances[8]
+packed__.instances[10].Parent = packed__.instances[9]
+packed__.instances[11].Parent = packed__.instances[9]
+packed__.instances[12].Parent = packed__.instances[11]
+packed__.instances[13].Parent = packed__.instances[11]
 packed__.instances[14].Parent = packed__.instances[13]
-packed__.instances[15].Parent = packed__.instances[2]
-packed__.instances[16].Parent = packed__.instances[15]
-packed__.instances[18].Parent = packed__.instances[17]
+packed__.instances[15].Parent = packed__.instances[13]
+packed__.instances[16].Parent = packed__.instances[13]
+task.wait()
+packed__.instances[17].Parent = packed__.instances[16]
+packed__.instances[18].Parent = packed__.instances[16]
 packed__.instances[19].Parent = packed__.instances[18]
-packed__.instances[20].Parent = packed__.instances[18]
-packed__.instances[22].Parent = packed__.instances[21]
+packed__.instances[20].Parent = packed__.instances[16]
+packed__.instances[21].Parent = packed__.instances[20]
+packed__.instances[22].Parent = packed__.instances[13]
 packed__.instances[23].Parent = packed__.instances[22]
-packed__.instances[24].Parent = packed__.instances[23]
+packed__.instances[24].Parent = packed__.instances[22]
 packed__.instances[25].Parent = packed__.instances[24]
 packed__.instances[26].Parent = packed__.instances[24]
-packed__.instances[27].Parent = packed__.instances[26]
-packed__.instances[28].Parent = packed__.instances[26]
-packed__.instances[29].Parent = packed__.instances[28]
-packed__.instances[30].Parent = packed__.instances[28]
-task.wait()
-packed__.instances[31].Parent = packed__.instances[28]
+packed__.instances[27].Parent = packed__.instances[24]
+packed__.instances[28].Parent = packed__.instances[13]
+packed__.instances[29].Parent = packed__.instances[11]
+packed__.instances[30].Parent = packed__.instances[29]
+packed__.instances[31].Parent = packed__.instances[29]
 packed__.instances[32].Parent = packed__.instances[31]
 packed__.instances[33].Parent = packed__.instances[31]
 packed__.instances[34].Parent = packed__.instances[33]
-packed__.instances[35].Parent = packed__.instances[31]
-packed__.instances[36].Parent = packed__.instances[35]
-packed__.instances[37].Parent = packed__.instances[28]
+packed__.instances[35].Parent = packed__.instances[33]
+packed__.instances[36].Parent = packed__.instances[33]
+packed__.instances[37].Parent = packed__.instances[31]
 packed__.instances[38].Parent = packed__.instances[37]
 packed__.instances[39].Parent = packed__.instances[37]
-packed__.instances[40].Parent = packed__.instances[39]
-packed__.instances[41].Parent = packed__.instances[39]
-packed__.instances[42].Parent = packed__.instances[39]
-packed__.instances[43].Parent = packed__.instances[28]
-packed__.instances[44].Parent = packed__.instances[26]
-packed__.instances[45].Parent = packed__.instances[44]
-packed__.instances[46].Parent = packed__.instances[44]
-packed__.instances[47].Parent = packed__.instances[46]
-packed__.instances[48].Parent = packed__.instances[46]
-packed__.instances[49].Parent = packed__.instances[48]
-packed__.instances[50].Parent = packed__.instances[48]
-packed__.instances[51].Parent = packed__.instances[48]
-packed__.instances[52].Parent = packed__.instances[46]
-packed__.instances[53].Parent = packed__.instances[52]
-packed__.instances[54].Parent = packed__.instances[52]
-packed__.instances[55].Parent = packed__.instances[52]
-packed__.instances[56].Parent = packed__.instances[52]
-packed__.instances[57].Parent = packed__.instances[52]
-packed__.instances[58].Parent = packed__.instances[57]
-packed__.instances[59].Parent = packed__.instances[57]
-packed__.instances[60].Parent = packed__.instances[44]
-packed__.instances[61].Parent = packed__.instances[44]
-packed__.instances[62].Parent = packed__.instances[44]
+packed__.instances[40].Parent = packed__.instances[37]
+packed__.instances[41].Parent = packed__.instances[37]
+packed__.instances[42].Parent = packed__.instances[37]
+packed__.instances[43].Parent = packed__.instances[42]
+packed__.instances[44].Parent = packed__.instances[42]
+packed__.instances[45].Parent = packed__.instances[29]
+packed__.instances[46].Parent = packed__.instances[29]
+packed__.instances[47].Parent = packed__.instances[29]
+packed__.instances[48].Parent = packed__.instances[11]
 task.wait()
-packed__.instances[63].Parent = packed__.instances[26]
-packed__.instances[64].Parent = packed__.instances[24]
-packed__.instances[65].Parent = packed__.instances[24]
-packed__.instances[66].Parent = packed__.instances[23]
+packed__.instances[49].Parent = packed__.instances[9]
+packed__.instances[50].Parent = packed__.instances[9]
+packed__.instances[51].Parent = packed__.instances[8]
+packed__.instances[52].Parent = packed__.instances[51]
+packed__.instances[53].Parent = packed__.instances[51]
+packed__.instances[54].Parent = packed__.instances[51]
+packed__.instances[55].Parent = packed__.instances[54]
+packed__.instances[56].Parent = packed__.instances[55]
+packed__.instances[57].Parent = packed__.instances[54]
+packed__.instances[58].Parent = packed__.instances[57]
+packed__.instances[59].Parent = packed__.instances[54]
+packed__.instances[60].Parent = packed__.instances[59]
+packed__.instances[61].Parent = packed__.instances[51]
+packed__.instances[62].Parent = packed__.instances[6]
+packed__.instances[63].Parent = packed__.instances[6]
+packed__.instances[64].Parent = packed__.instances[63]
+packed__.instances[65].Parent = packed__.instances[64]
+packed__.instances[66].Parent = packed__.instances[64]
 packed__.instances[67].Parent = packed__.instances[66]
 packed__.instances[68].Parent = packed__.instances[66]
 packed__.instances[69].Parent = packed__.instances[66]
-packed__.instances[70].Parent = packed__.instances[69]
+packed__.instances[70].Parent = packed__.instances[64]
 packed__.instances[71].Parent = packed__.instances[70]
-packed__.instances[72].Parent = packed__.instances[69]
-packed__.instances[73].Parent = packed__.instances[72]
-packed__.instances[74].Parent = packed__.instances[69]
+packed__.instances[72].Parent = packed__.instances[70]
+packed__.instances[73].Parent = packed__.instances[70]
+packed__.instances[74].Parent = packed__.instances[64]
 packed__.instances[75].Parent = packed__.instances[74]
-packed__.instances[76].Parent = packed__.instances[66]
-packed__.instances[77].Parent = packed__.instances[21]
-packed__.instances[78].Parent = packed__.instances[21]
+packed__.instances[76].Parent = packed__.instances[74]
+packed__.instances[77].Parent = packed__.instances[74]
+packed__.instances[78].Parent = packed__.instances[64]
 packed__.instances[79].Parent = packed__.instances[78]
-packed__.instances[80].Parent = packed__.instances[79]
-packed__.instances[81].Parent = packed__.instances[80]
-packed__.instances[82].Parent = packed__.instances[79]
-packed__.instances[83].Parent = packed__.instances[21]
-packed__.instances[84].Parent = packed__.instances[21]
-packed__.instances[85].Parent = packed__.instances[21]
-packed__.instances[86].Parent = packed__.instances[21]
-packed__.instances[87].Parent = packed__.instances[21]
-packed__.instances[88].Parent = packed__.instances[21]
-packed__.instances[89].Parent = packed__.instances[21]
-packed__.instances[90].Parent = packed__.instances[21]
-packed__.instances[91].Parent = packed__.instances[21]
-packed__.instances[92].Parent = packed__.instances[91]
-packed__.instances[93].Parent = packed__.instances[92]
-packed__.instances[94].Parent = packed__.instances[92]
+packed__.instances[80].Parent = packed__.instances[78]
 task.wait()
-packed__.instances[95].Parent = packed__.instances[91]
-packed__.instances[96].Parent = packed__.instances[21]
-packed__.instances[97].Parent = packed__.instances[96]
-packed__.instances[98].Parent = packed__.instances[21]
-packed__.instances[99].Parent = packed__.instances[21]
-packed__.instances[100].Parent = packed__.instances[21]
-packed__.instances[101].Parent = packed__.instances[21]
-packed__.instances[102].Parent = packed__.instances[21]
-packed__.instances[103].Parent = packed__.instances[21]
-packed__.instances[104].Parent = packed__.instances[103]
-packed__.instances[105].Parent = packed__.instances[104]
+packed__.instances[81].Parent = packed__.instances[78]
+packed__.instances[82].Parent = packed__.instances[63]
+packed__.instances[83].Parent = packed__.instances[82]
+packed__.instances[84].Parent = packed__.instances[82]
+packed__.instances[85].Parent = packed__.instances[6]
+packed__.instances[86].Parent = packed__.instances[85]
+packed__.instances[87].Parent = packed__.instances[86]
+packed__.instances[88].Parent = packed__.instances[86]
+packed__.instances[89].Parent = packed__.instances[88]
+packed__.instances[90].Parent = packed__.instances[88]
+packed__.instances[91].Parent = packed__.instances[88]
+packed__.instances[92].Parent = packed__.instances[88]
+packed__.instances[93].Parent = packed__.instances[88]
+packed__.instances[94].Parent = packed__.instances[88]
+packed__.instances[95].Parent = packed__.instances[94]
+packed__.instances[96].Parent = packed__.instances[94]
+packed__.instances[97].Parent = packed__.instances[6]
+packed__.instances[98].Parent = packed__.instances[6]
+packed__.instances[99].Parent = packed__.instances[6]
+packed__.instances[100].Parent = packed__.instances[6]
+packed__.instances[101].Parent = packed__.instances[6]
+packed__.instances[102].Parent = packed__.instances[6]
+packed__.instances[103].Parent = packed__.instances[6]
+packed__.instances[104].Parent = packed__.instances[6]
+packed__.instances[105].Parent = packed__.instances[6]
 packed__.instances[106].Parent = packed__.instances[105]
-packed__.instances[107].Parent = packed__.instances[105]
-packed__.instances[108].Parent = packed__.instances[105]
-packed__.instances[109].Parent = packed__.instances[108]
-packed__.instances[110].Parent = packed__.instances[109]
-packed__.instances[111].Parent = packed__.instances[109]
-packed__.instances[112].Parent = packed__.instances[111]
-packed__.instances[113].Parent = packed__.instances[111]
-packed__.instances[114].Parent = packed__.instances[109]
-packed__.instances[115].Parent = packed__.instances[114]
-packed__.instances[116].Parent = packed__.instances[109]
-packed__.instances[117].Parent = packed__.instances[108]
-packed__.instances[118].Parent = packed__.instances[108]
-packed__.instances[119].Parent = packed__.instances[118]
-packed__.instances[120].Parent = packed__.instances[108]
-packed__.instances[121].Parent = packed__.instances[21]
-packed__.instances[122].Parent = packed__.instances[21]
-packed__.instances[123].Parent = packed__.instances[21]
-packed__.instances[124].Parent = packed__.instances[21]
-packed__.instances[125].Parent = packed__.instances[21]
-packed__.instances[2].Parent = packed__.instances[1]
+packed__.instances[107].Parent = packed__.instances[106]
+packed__.instances[108].Parent = packed__.instances[106]
+packed__.instances[109].Parent = packed__.instances[105]
+packed__.instances[110].Parent = packed__.instances[6]
+packed__.instances[111].Parent = packed__.instances[110]
+packed__.instances[112].Parent = packed__.instances[6]
 task.wait()
-packed__.instances[17].Parent = packed__.instances[1]
-packed__.instances[21].Parent = packed__.instances[1]
-packed__.modules[22] = function(...)
-local script = packed__.instances[22]
--- Descripcion: Crea ventanas de aplicacion (barra, pestanas, candado, niveles y escala global).
+packed__.instances[113].Parent = packed__.instances[6]
+packed__.instances[114].Parent = packed__.instances[6]
+packed__.instances[115].Parent = packed__.instances[6]
+packed__.instances[116].Parent = packed__.instances[6]
+packed__.instances[117].Parent = packed__.instances[6]
+packed__.instances[118].Parent = packed__.instances[117]
+packed__.instances[119].Parent = packed__.instances[118]
+packed__.instances[120].Parent = packed__.instances[119]
+packed__.instances[121].Parent = packed__.instances[119]
+packed__.instances[122].Parent = packed__.instances[119]
+packed__.instances[123].Parent = packed__.instances[122]
+packed__.instances[124].Parent = packed__.instances[123]
+packed__.instances[125].Parent = packed__.instances[123]
+packed__.instances[126].Parent = packed__.instances[125]
+packed__.instances[127].Parent = packed__.instances[125]
+packed__.instances[128].Parent = packed__.instances[123]
+packed__.instances[129].Parent = packed__.instances[128]
+packed__.instances[130].Parent = packed__.instances[123]
+packed__.instances[131].Parent = packed__.instances[122]
+packed__.instances[132].Parent = packed__.instances[122]
+packed__.instances[133].Parent = packed__.instances[132]
+packed__.instances[134].Parent = packed__.instances[122]
+packed__.instances[135].Parent = packed__.instances[6]
+packed__.instances[136].Parent = packed__.instances[6]
+packed__.instances[137].Parent = packed__.instances[6]
+packed__.instances[138].Parent = packed__.instances[6]
+packed__.instances[139].Parent = packed__.instances[6]
+packed__.instances[2].Parent = packed__.instances[1]
+packed__.instances[6].Parent = packed__.instances[1]
+packed__.modules[7] = function(...)
+local script = packed__.instances[7]
+-- Descripcion: Crea ventanas de aplicacion (barra, pestanas, candado, ayuda, niveles y escala global).
 -- Uso: require(...).new(Configs); depende de UIFuncs, Janitor, SaveFramesData, IconPainter.
 -- Crea ApplicationsScreenGui al cargar; DestroyAll() elimina ventanas, interfaz y conexiones.
 local module = {}
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local UIFuncs = require(packed__.instances[78])
-local GetExampleFunc = require(packed__.instances[83])
-local AllDataShared = require(packed__.instances[84])
-local Janitor = require(packed__.instances[85])
-local SaveFramesData = require(packed__.instances[86])
-local UniqueIdCreator = require(packed__.instances[87])
-local TableModule = require(packed__.instances[88])
-local IconPainter = require(packed__.instances[77])
+local UIFuncs = require(packed__.instances[85])
+local GetExampleFunc = require(packed__.instances[97])
+local AllDataShared = require(packed__.instances[98])
+local Janitor = require(packed__.instances[99])
+local SaveFramesData = require(packed__.instances[100])
+local UniqueIdCreator = require(packed__.instances[101])
+local TableModule = require(packed__.instances[102])
+local IconPainter = require(packed__.instances[62])
 
-local MultiFind = require(packed__.instances[89])
+local MultiFind = require(packed__.instances[103])
 
 local GlobalJanitor = AllDataShared.GlobalJanitor
 local PlayerGui = AllDataShared.PlayerGui
@@ -1322,7 +1415,8 @@ function Application:_CreateLockButton()
 		self.LockButtonConn:Disconnect()
 		self.LockButtonConn = nil
 	end
-	self.LockButtonConn = button.Activated:Connect(function()
+	UIFuncs.SetExtraInformationMessage(button, "Fijar ventana")
+	self.LockButtonConn = UIFuncs.ConnectActivated(button, function()
 		self:SetLocked(not self._Locked)
 	end)
 	self.Janitor:AddConnection(self.LockButtonConn,nil,{Destruir = true})
@@ -1770,8 +1864,8 @@ type Tab = typeof(Tab) & {
 
 return module :: module
 end
-packed__.modules[77] = function(...)
-local script = packed__.instances[77]
+packed__.modules[62] = function(...)
+local script = packed__.instances[62]
 -- Descripcion: Pinta los iconos 48x48 de IconData como mascaras blancas en ImageLabel/ImageButton.
 -- Uso: require(...).Apply(imageObject, iconName, onResult?); DestroyAll limpia la cache de EditableImage.
 -- Prueba una sola vez getcustomasset/getsynasset con PNG o EditableImage; no bloquea al construir la UI.
@@ -1780,7 +1874,7 @@ local module = {}
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local ContentProvider = game:GetService("ContentProvider")
 local AssetService = game:GetService("AssetService")
-local IconData = require(packed__.instances[90])
+local IconData = require(packed__.instances[104])
 
 local SIZE = IconData.size
 local PIXEL_COUNT = SIZE * SIZE
@@ -2168,33 +2262,457 @@ EnsureProbe()
 return module
 
 end
-packed__.modules[78] = function(...)
-local script = packed__.instances[78]
--- Descripcion: Utilidades de UI: puntero, arrastre, redimensionado, limites de pantalla y mensajes.
--- Uso: require(...).SetButtonDragger/SetButtonResizer/ClampFrameToScreen/DestroyAll.
--- Crea UIFuncsScreenGui y conexiones globales; DestroyAll elimina su interfaz, conexiones y estado.
+packed__.modules[63] = function(...)
+local script = packed__.instances[63]
+-- Descripcion: Menu raiz CAU de 4 botones (catalogo, herramientas, extras, ajustes) con ayuda.
+-- Uso: Start(); GetWindow(clave)/SetContent(clave,ui) para fases futuras; Destroy() limpia todo.
+-- Hijas: MenuContent y WindowContent; requiere CreateApplicationUI, UIFuncs e IconPainter.
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local GuiService = game:GetService("GuiService")
+local CreateApplicationUI = require(packed__.instances[7])
+local UIFuncs = require(packed__.instances[85])
+local IconPainter = require(packed__.instances[62])
+
+local module = {}
+
+local MENU_WINDOWS = {
+	{ Key = "catalog", ButtonName = "Catalog", Title = "Catálogo", IconName = "catalog", Tip = "Catálogo de modelos", Shortcut = "C", Order = 1 },
+	{ Key = "tools", ButtonName = "Tools", Title = "Herramientas", IconName = "tools", Tip = "Herramientas de construcción", Shortcut = "H", Order = 2 },
+	{ Key = "extras", ButtonName = "Extras", Title = "Extras", IconName = "extras", Tip = "Extras de Piggy", Shortcut = "E", Order = 3 },
+	{ Key = "settings", ButtonName = "Settings", Title = "Ajustes", IconName = "settings", Tip = "Ajustes", Shortcut = "A", Order = 4 },
+}
+
+local VERTICAL_SIZE = UDim2.fromOffset(120, 250)
+local HORIZONTAL_SIZE = UDim2.fromOffset(224, 96)
+local MINIMIZED_HEIGHT = 35
+local CHILD_SIZE = UDim2.fromOffset(240, 160)
+local SCREEN_MARGIN = 8
+local WINDOW_GAP = 8
+-- Reserva la esquina inferior derecha que ocupa el salto nativo en movil.
+local JUMP_RESERVE = Vector2.new(96, 112)
+
+local ACCENT = Color3.fromRGB(233, 180, 76)
+local ACCENT_INK = Color3.fromRGB(26, 20, 8)
+local BUTTON_IDLE = Color3.fromRGB(32, 42, 46)
+local ICON_IDLE = Color3.fromRGB(237, 242, 239)
+local BORDER_IDLE = Color3.fromRGB(255, 255, 255)
+local BORDER_IDLE_TRANSPARENCY = 0.72
+
+local State = nil
+
+local function GetUsableRect(): (number, number, number, number)
+	local parent = State and State.MenuApp and State.MenuApp.UI and State.MenuApp.UI.Parent
+	local pos = Vector2.zero
+	local size = Vector2.zero
+	if parent then
+		pos = parent.AbsolutePosition
+		size = parent.AbsoluteSize
+	end
+	if size.X <= 0 or size.Y <= 0 then
+		local camera = workspace.CurrentCamera
+		size = camera and camera.ViewportSize or Vector2.new(844, 390)
+		pos = Vector2.zero
+	end
+	local left, top = pos.X, pos.Y
+	local right, bottom = left + size.X, top + size.Y
+	if parent and parent:IsA("ScreenGui") and parent.IgnoreGuiInset then
+		local inset = GuiService:GetGuiInset()
+		left += inset.X
+		top += inset.Y
+	end
+	return left, top, right, bottom
+end
+
+local function GetAppAbsoluteSize(appUI: GuiObject): Vector2
+	local size = appUI.AbsoluteSize
+	if size.X > 0 and size.Y > 0 then return size end
+	local parentSize = appUI.Parent and appUI.Parent.AbsoluteSize or Vector2.zero
+	local scale = 1
+	local uiScale = appUI:FindFirstChildOfClass("UIScale")
+	if uiScale then scale = uiScale.Scale end
+	return Vector2.new(
+		(appUI.Size.X.Scale * parentSize.X + appUI.Size.X.Offset) * scale,
+		(appUI.Size.Y.Scale * parentSize.Y + appUI.Size.Y.Offset) * scale
+	)
+end
+
+local function SetAppAbsolutePosition(appUI: GuiObject, x: number, y: number)
+	local parent = appUI.Parent
+	local parentPos = parent and parent.AbsolutePosition or Vector2.zero
+	appUI.AnchorPoint = Vector2.new(0, 0)
+	appUI.Position = UDim2.new(0, math.floor(x - parentPos.X + 0.5), 0, math.floor(y - parentPos.Y + 0.5))
+end
+
+local function RectOverlaps(ax: number, ay: number, aw: number, ah: number, bx: number, by: number, bw: number, bh: number): boolean
+	return ax < bx + bw and ax + aw > bx and ay < by + bh and ay + ah > by
+end
+
+local function FindMenuPosition(prefX: number, prefY: number, width: number, height: number): (number, number)
+	local left, top, right, bottom = GetUsableRect()
+	local maxX = math.max(left, right - width)
+	local maxY = math.max(top, bottom - height)
+	local x = math.clamp(prefX, left, maxX)
+	local y = math.clamp(prefY, top, maxY)
+	local jumpX = right - JUMP_RESERVE.X
+	local jumpY = bottom - JUMP_RESERVE.Y
+	if not RectOverlaps(x, y, width, height, jumpX, jumpY, JUMP_RESERVE.X, JUMP_RESERVE.Y) then
+		return x, y
+	end
+	local candidates = {
+		{jumpX - WINDOW_GAP - width, y},
+		{x, jumpY - WINDOW_GAP - height},
+		{left + SCREEN_MARGIN, y},
+		{x, top + SCREEN_MARGIN},
+	}
+	for _, candidate in ipairs(candidates) do
+		local cx = math.clamp(candidate[1], left, maxX)
+		local cy = math.clamp(candidate[2], top, maxY)
+		if not RectOverlaps(cx, cy, width, height, jumpX, jumpY, JUMP_RESERVE.X, JUMP_RESERVE.Y) then
+			return cx, cy
+		end
+	end
+	return x, y
+end
+
+local function PositionMenuAt(prefX: number, prefY: number)
+	if not State or not State.MenuApp then return end
+	local menuSize = GetAppAbsoluteSize(State.MenuApp.UI)
+	local x, y = FindMenuPosition(prefX, prefY, menuSize.X, menuSize.Y)
+	SetAppAbsolutePosition(State.MenuApp.UI, x, y)
+end
+
+local function PositionChildWindow(appUI: GuiObject)
+	if not State or not State.MenuApp then return end
+	local left, top, right, bottom = GetUsableRect()
+	local menuUI = State.MenuApp.UI
+	local menuSize = GetAppAbsoluteSize(menuUI)
+	local menuWidth, menuHeight = menuSize.X, menuSize.Y
+	local menuX, menuY = menuUI.AbsolutePosition.X, menuUI.AbsolutePosition.Y
+	local childSize = GetAppAbsoluteSize(appUI)
+	local width, height = childSize.X, childSize.Y
+	local maxX = math.max(left, right - width)
+	local maxY = math.max(top, bottom - height)
+	local candidates = {
+		{menuX - WINDOW_GAP - width, menuY},
+		{menuX + menuWidth + WINDOW_GAP, menuY},
+		{menuX, menuY + menuHeight + WINDOW_GAP},
+		{menuX, menuY - WINDOW_GAP - height},
+	}
+	for _, candidate in ipairs(candidates) do
+		local x = math.clamp(candidate[1], left, maxX)
+		local y = math.clamp(candidate[2], top, maxY)
+		local fits = x >= left - 0.5 and x + width <= right + 0.5
+			and y >= top - 0.5 and y + height <= bottom + 0.5
+		if fits and not RectOverlaps(x, y, width, height, menuX, menuY, menuWidth, menuHeight) then
+			SetAppAbsolutePosition(appUI, x, y)
+			return
+		end
+	end
+	local leftSpace = menuX - WINDOW_GAP - left
+	local rightSpace = right - (menuX + menuWidth) - WINDOW_GAP
+	local x = if leftSpace >= rightSpace then menuX - WINDOW_GAP - width else menuX + menuWidth + WINDOW_GAP
+	SetAppAbsolutePosition(appUI, math.clamp(x, left, maxX), math.clamp(menuY, top, maxY))
+end
+
+local function PositionVisibleChildren()
+	if not State then return end
+	for _, child in pairs(State.Windows) do
+		if child.App and child.App.UI and child.App.UI.Visible then
+			PositionChildWindow(child.App.UI)
+		end
+	end
+end
+
+local function ApplyIcon(imageLabel: ImageLabel?, iconName: string)
+	if not imageLabel then return end
+	imageLabel.Image = ""
+	imageLabel.Visible = false
+	IconPainter.Apply(imageLabel, iconName, function(applied: boolean)
+		if imageLabel.Parent then
+			imageLabel.Visible = applied
+		end
+	end)
+end
+
+local function UpdateMenuButton(child, isOpen: boolean)
+	local button = child and child.Button
+	if not button then return end
+	button.BackgroundColor3 = if isOpen then ACCENT else BUTTON_IDLE
+	local icon = button:FindFirstChild("Icon")
+	if icon and icon:IsA("ImageLabel") then
+		icon.ImageColor3 = if isOpen then ACCENT_INK else ICON_IDLE
+	end
+	local border = button:FindFirstChild("Border")
+	if border and border:IsA("UIStroke") then
+		border.Color = if isOpen then ACCENT else BORDER_IDLE
+		border.Transparency = if isOpen then 0 else BORDER_IDLE_TRANSPARENCY
+	end
+end
+
+local function CreateChildWindow(config, windowTemplate: Instance)
+	local app = CreateApplicationUI.new({
+		Title = config.Title,
+		ParentApp = State.MenuApp,
+		LockMode = "Button",
+	})
+	app.UI.Size = CHILD_SIZE
+	app.UI.AnchorPoint = Vector2.new(0, 0)
+	app.UI.Visible = false
+	ApplyIcon(app.UI.Frame.Bar.Left.Icon, config.IconName)
+
+	local content = windowTemplate:Clone()
+	app:AddTab({ TabName = "" }):PutUI(content)
+	local placeholder = content:FindFirstChild("Placeholder")
+	local body = content:FindFirstChild("Body")
+	if not placeholder or not body then
+		error("WindowContent debe tener Placeholder y Body")
+	end
+	local function UpdatePlaceholder()
+		if placeholder.Parent then
+			placeholder.Visible = #body:GetChildren() == 0
+		end
+	end
+	UpdatePlaceholder()
+	app.Janitor:AddConnection(body.ChildAdded:Connect(UpdatePlaceholder), nil, {Destruir = true})
+	app.Janitor:AddConnection(body.ChildRemoved:Connect(UpdatePlaceholder), nil, {Destruir = true})
+
+	local closeConn = app:AddTopbarButton({
+		IconName = "close",
+		ExtraText = "Cerrar ventana",
+		Order = 0,
+	})
+	app.Janitor:AddConnection(UIFuncs.ConnectActivated(closeConn.Button, function()
+		app.UI.Visible = false
+	end), nil, {Destruir = true})
+
+	local child = {
+		App = app,
+		Body = body,
+		Placeholder = placeholder,
+		Button = nil,
+	}
+	app.Janitor:AddConnection(app.UI:GetPropertyChangedSignal("Visible"):Connect(function()
+		UpdateMenuButton(child, app.UI.Visible == true)
+		if app.UI.Visible then
+			PositionChildWindow(app.UI)
+		end
+	end), nil, {Destruir = true})
+	return child
+end
+
+local function ToggleChild(key: string)
+	if not State then return end
+	local child = State.Windows[key]
+	if not child then return end
+	local appUI = child.App.UI
+	if appUI.Visible then
+		appUI.Visible = false
+		return
+	end
+	PositionChildWindow(appUI)
+	appUI.Visible = true
+	task.defer(function()
+		if State and child.App and child.App.UI and child.App.UI.Visible then
+			PositionChildWindow(child.App.UI)
+		end
+	end)
+end
+
+local function ApplyMenuLayout()
+	local state = State
+	if not state then return end
+	local vertical = state.Vertical
+	local menuUI = state.MenuApp.UI
+	local baseSize = if vertical then VERTICAL_SIZE else HORIZONTAL_SIZE
+	local height = if state.Minimized then MINIMIZED_HEIGHT else baseSize.Y.Offset
+	menuUI.Size = UDim2.new(0, baseSize.X.Offset, 0, height)
+	if state.Layout then
+		state.Layout.FillDirection = if vertical then Enum.FillDirection.Vertical else Enum.FillDirection.Horizontal
+	end
+	menuUI.Frame.TabsFrame.Visible = not state.Minimized
+end
+
+local function UpdateOrientButton()
+	local state = State
+	if not state or not state.OrientButton then return end
+	local iconName = if state.Vertical then "layoutHorizontal" else "layoutVertical"
+	local tip = if state.Vertical then "Cambiar a horizontal" else "Cambiar a vertical"
+	IconPainter.Apply(state.OrientButton.ImageLabel, iconName)
+	UIFuncs.SetExtraInformationMessage(state.OrientButton, tip)
+end
+
+local function PositionMenuWithRightEdge(state, rightEdge: number, prefY: number)
+	if State ~= state then return end
+	PositionMenuAt(rightEdge - GetAppAbsoluteSize(state.MenuApp.UI).X, prefY)
+end
+
+local function ToggleOrientation()
+	local state = State
+	if not state then return end
+	local menuUI = state.MenuApp.UI
+	local prefY = menuUI.AbsolutePosition.Y
+	local rightEdge = menuUI.AbsolutePosition.X + GetAppAbsoluteSize(menuUI).X
+	state.Vertical = not state.Vertical
+	ApplyMenuLayout()
+	UpdateOrientButton()
+	PositionMenuWithRightEdge(state, rightEdge, prefY)
+	task.defer(PositionMenuWithRightEdge, state, rightEdge, prefY)
+end
+
+local function ToggleMinimize()
+	local state = State
+	if not state then return end
+	local prefX, prefY = state.MenuApp.UI.AbsolutePosition.X, state.MenuApp.UI.AbsolutePosition.Y
+	state.Minimized = not state.Minimized
+	ApplyMenuLayout()
+	PositionMenuAt(prefX, prefY)
+	task.defer(function()
+		if State == state then
+			PositionMenuAt(prefX, prefY)
+		end
+	end)
+end
+
+function module.Start()
+	if State then return module end
+	local menuTemplate = script:WaitForChild("MenuContent")
+	local windowTemplate = script:WaitForChild("WindowContent")
+	local menuApp = CreateApplicationUI.new({
+		Title = "Menú",
+		Root = true,
+	})
+	local state = {
+		MenuApp = menuApp,
+		Windows = {},
+		Vertical = true,
+		Minimized = false,
+	}
+	State = state
+
+	menuApp.UI.Size = VERTICAL_SIZE
+	menuApp.UI.AnchorPoint = Vector2.new(0, 0)
+	ApplyIcon(menuApp.UI.Frame.Bar.Left.Icon, "extras")
+
+	local content = menuTemplate:Clone()
+	local layout = content:FindFirstChild("MenuLayout")
+	if not layout or not layout:IsA("UIListLayout") then
+		error("MenuContent debe tener MenuLayout")
+	end
+	state.Layout = layout
+	menuApp:AddTab({ TabName = "" }):PutUI(content)
+
+	local orientConn = menuApp:AddTopbarButton({
+		IconName = "layoutHorizontal",
+		ExtraText = "Cambiar a horizontal",
+		Order = 0,
+	})
+	local minimizeConn = menuApp:AddTopbarButton({
+		IconName = "minimize",
+		ExtraText = "Minimizar",
+		Order = 1,
+	})
+	state.OrientButton = orientConn.Button
+	menuApp.Janitor:AddConnection(UIFuncs.ConnectActivated(orientConn.Button, ToggleOrientation), nil, {Destruir = true})
+	menuApp.Janitor:AddConnection(UIFuncs.ConnectActivated(minimizeConn.Button, ToggleMinimize), nil, {Destruir = true})
+
+	for _, config in ipairs(MENU_WINDOWS) do
+		local button = content:FindFirstChild(config.ButtonName)
+		if button then
+			button.LayoutOrder = config.Order
+			local icon = button:FindFirstChild("Icon")
+			if icon and icon:IsA("ImageLabel") then
+				ApplyIcon(icon, config.IconName)
+			end
+			UIFuncs.SetExtraInformationMessage(button, config.Tip, config.Shortcut)
+			local child = CreateChildWindow(config, windowTemplate)
+			child.Button = button
+			state.Windows[config.Key] = child
+			UpdateMenuButton(child, false)
+			menuApp.Janitor:AddConnection(UIFuncs.ConnectActivated(button, function()
+				ToggleChild(config.Key)
+			end), nil, {Destruir = true})
+		end
+	end
+
+	menuApp.Janitor:AddConnection(menuApp.UI:GetPropertyChangedSignal("Position"):Connect(PositionVisibleChildren), nil, {Destruir = true})
+	menuApp.Janitor:AddConnection(menuApp.UI:GetPropertyChangedSignal("Size"):Connect(PositionVisibleChildren), nil, {Destruir = true})
+
+	local _, top, right = GetUsableRect()
+	local width = GetAppAbsoluteSize(menuApp.UI).X
+	PositionMenuAt(right - SCREEN_MARGIN - width, top + SCREEN_MARGIN)
+	menuApp.UI.Visible = true
+	UpdateOrientButton()
+	task.defer(function()
+		if State ~= state then return end
+		local _, deferredTop, deferredRight = GetUsableRect()
+		local deferredWidth = GetAppAbsoluteSize(menuApp.UI).X
+		PositionMenuAt(deferredRight - SCREEN_MARGIN - deferredWidth, deferredTop + SCREEN_MARGIN)
+	end)
+	return module
+end
+
+function module.GetWindow(key: string)
+	if not State then return nil end
+	return State.Windows[key]
+end
+
+function module.SetContent(key: string, ui: GuiObject)
+	local child = State and State.Windows[key]
+	if not child or not ui then return end
+	for _, existing in ipairs(child.Body:GetChildren()) do
+		existing:Destroy()
+	end
+	ui.Parent = child.Body
+end
+
+function module.Destroy()
+	local state = State
+	State = nil
+	if not state then return end
+	for _, child in pairs(state.Windows) do
+		local app = child.App
+		if app and app.Janitor and not app.Janitor:IsDestroyed() then
+			app:Destroy()
+		end
+	end
+	local menuApp = state.MenuApp
+	if menuApp and menuApp.Janitor and not menuApp.Janitor:IsDestroyed() then
+		menuApp:Destroy()
+	end
+end
+
+return module
+
+end
+packed__.modules[85] = function(...)
+local script = packed__.instances[85]
+-- Descripcion: UI: puntero, arrastre, redimensionado, limites y ayuda a 333 ms (raton/toque).
+-- Uso: SetExtraInformationMessage(boton,texto,atajo?), ConnectActivated(boton,fn), DestroyAll.
+-- Crea UIFuncsScreenGui y conexiones; DestroyAll borra interfaz, conexiones y estado.
 local module = {}
 
 local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local TextService = game:GetService("TextService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Janitor = require(packed__.instances[85])
+local Janitor = require(packed__.instances[99])
 local GuiService = game:GetService("GuiService")
-local UniqueIDCreator = require(packed__.instances[87])
-local Bindables = require(packed__.instances[91])
-local DataSaver = require(packed__.instances[96])
-local CustomConsoleFuncs = require(packed__.instances[98])
-local UniqueIdCreator = require(packed__.instances[87])
+local UniqueIDCreator = require(packed__.instances[101])
+local Bindables = require(packed__.instances[105])
+local DataSaver = require(packed__.instances[110])
+local CustomConsoleFuncs = require(packed__.instances[112])
+local UniqueIdCreator = require(packed__.instances[101])
 
-local AllDataShared = require(packed__.instances[84])
+local AllDataShared = require(packed__.instances[98])
 
 local GlobalJanitor = AllDataShared.GlobalJanitor
 
 local ModuleJanitor = nil
 local ScreenGui = nil
-local ExtraInformationTextlabel = nil
+local ExtraInformationFrame = nil
+local ExtraInformationLabel = nil
+local ExtraInformationShortcut = nil
 local ExampleResizerButton = nil
-local ExtraInformationJanitor = nil
-local ActualmenteViendo = nil
 local ActiveGesture = nil
 local Ids = {}
 local FrameJanitors = {}
@@ -2214,7 +2732,9 @@ local function InitUI()
 	ScreenGui = script.UIFuncsScreenGui:Clone()
 	ScreenGui.Parent = AllDataShared.PlayerGui
 	ModuleJanitor:AddInstance(ScreenGui,nil,{Destruir = true})
-	ExtraInformationTextlabel = ScreenGui.ExtraInformation
+	ExtraInformationFrame = ScreenGui.ExtraInformation
+	ExtraInformationLabel = ExtraInformationFrame.Label
+	ExtraInformationShortcut = ExtraInformationFrame.Shortcut
 	ExampleResizerButton = ScreenGui.ExampleResizerButton
 	ExampleResizerButton.Parent = nil
 	ModuleJanitor:AddInstance(ExampleResizerButton,nil,{Destruir = true})
@@ -2761,141 +3281,264 @@ function module.SetButtonDragger(Button:GuiButton?,FrameToMove:GuiObject)
 	return conn
 end
 
-ExtraInformationJanitor = Janitor.new()
-ModuleJanitor:AddJanitor(ExtraInformationJanitor,"ExtraInformationJanitor",{
-	DestruirTarget = true,
-	Destruir = true,
-})
+-- Ayuda emergente: 333 ms con el raton encima o el dedo mantenido en un boton.
+local EXTRA_INFO_DELAY = 0.333
+local EXTRA_INFO_OFFSET = 14
+local EXTRA_INFO_MARGIN = 4
+local EXTRA_INFO_MAX_TEXT_WIDTH = 170
+local EXTRA_INFO_TEXT_SIZE = 12
+local EXTRA_INFO_FONT = Enum.Font.SourceSansSemibold
+local EXTRA_INFO_DRAG_DISTANCE = 12
 
-ModuleJanitor:AddConnection(
-	ExtraInformationTextlabel.Changed:Connect(function(prop)
-		if prop ~= "Visible" then return end
-		ExtraInformationJanitor:Cleanup()
-		if ExtraInformationTextlabel.Visible then
-			
-			ExtraInformationJanitor:AddConnection(
-				UserInputService.InputChanged:Connect(function(Input)
-					if 
-						ExtraInformationTextlabel.Visible and (
-							Input.UserInputType == Enum.UserInputType.MouseMovement or
-								Input.UserInputType == Enum.UserInputType.Touch
-						)	
-					then
+local ButtonStates = {}
+local CurrentTooltipFrame = nil
+local TooltipWatchConnection = nil
+local TooltipGeneration = 0
 
-						local mousePos = module.ApplyGuiInset(
-							module.GetPointerPosition(),
-							ScreenGui
-						) + Vector2.new(15,15)
-
-						local MaxPositionOfTextLabel = mousePos + Vector2.new(
-							ExtraInformationTextlabel.TextBounds.X,
-							ExtraInformationTextlabel.TextBounds.Y
-						)
-						local screenSize = ScreenGui.AbsoluteSize
-
-						local PositionRemoverX = 0
-						local PositionRemoverY = 0
-						if MaxPositionOfTextLabel.X > screenSize.X or MaxPositionOfTextLabel.Y > screenSize.Y then
-							PositionRemoverX = MaxPositionOfTextLabel.X - screenSize.X
-							PositionRemoverY = MaxPositionOfTextLabel.Y - screenSize.Y
-							if PositionRemoverX < 0 then
-								PositionRemoverX = 0
-							end
-							if PositionRemoverY < 0 then
-								PositionRemoverY = 0
-							end
-						end
-						mousePos = mousePos - Vector2.new(PositionRemoverX, PositionRemoverY)
-
-
-						-- Convertir a escala (0 - 1)
-						local scaleX = mousePos.X / screenSize.X
-						local scaleY = mousePos.Y / screenSize.Y
-
-						-- Clamp por seguridad
-						scaleX = math.clamp(scaleX, 0, 1)
-						scaleY = math.clamp(scaleY, 0, 1)
-
-						-- Tamaño restante de pantalla
-						local sizeX = 1 - scaleX
-						local sizeY = 1 - scaleY
-
-						-- Aplicar
-						ExtraInformationTextlabel.Position = UDim2.new(scaleX, 0, scaleY, 0)
-						ExtraInformationTextlabel.Size = UDim2.new(sizeX, 0, sizeY, 0)
-					end
-				end),nil,{Destruir = false}
-			)
-			
-		end
-	end),nil,{Destruir = true}
-)
-	
---Funcion para hacer que el frame otorgado tenga un mensaje de informacion
-function module.SetExtraInformationMessage(Frame:GuiButton,Information:string)
-	
-	Information = Information or ""
-	Frame:SetAttribute("ExtraInformation",Information)
-	EnsureInit()
-	if not ExtraInformationTextlabel or not ModuleJanitor then return end
-	
-	if FrameJanitors[Frame] then return end
-
-	Information = Information or ""
-
-	local function OnMouseEnter()
-		if not ExtraInformationTextlabel then return end
-		ActualmenteViendo = Frame
-		ExtraInformationTextlabel.Visible = true
-		ExtraInformationTextlabel.Text = Frame:GetAttribute("ExtraInformation")
+-- Busca la ScreenGui real del boton: puede no ser la de la ayuda.
+local function IsFrameVisibleOnScreen(frame: GuiObject): boolean
+	if not frame or not frame.Parent then return false end
+	local node: Instance? = frame
+	while node and not node:IsA("ScreenGui") do
+		if node:IsA("GuiObject") and not node.Visible then return false end
+		node = node.Parent
 	end
-	
+	return node ~= nil and node.Enabled
+end
 
-	---
-	
+local function StopTooltipWatch()
+	if TooltipWatchConnection then
+		TooltipWatchConnection:Disconnect()
+		TooltipWatchConnection = nil
+	end
+end
+
+local function HideExtraInformation()
+	if ExtraInformationFrame then
+		ExtraInformationFrame.Visible = false
+	end
+	CurrentTooltipFrame = nil
+	StopTooltipWatch()
+end
+
+local function PlaceExtraInformation()
+	if not ExtraInformationFrame or not ExtraInformationFrame.Visible then return end
+	local size = ExtraInformationFrame.AbsoluteSize
+	if size.X <= 0 or size.Y <= 0 then return end
+	local screenSize = ScreenGui and ScreenGui.AbsoluteSize or Vector2.zero
+	if screenSize.X <= 0 or screenSize.Y <= 0 then
+		local camera = workspace.CurrentCamera
+		screenSize = camera and camera.ViewportSize or Vector2.zero
+	end
+	if screenSize.X <= 0 or screenSize.Y <= 0 then return end
+	local pointer = module.ApplyGuiInset(module.GetPointerPosition(), ScreenGui)
+	local pos = pointer + Vector2.new(EXTRA_INFO_OFFSET, EXTRA_INFO_OFFSET)
+	local maxX = math.max(EXTRA_INFO_MARGIN, screenSize.X - size.X - EXTRA_INFO_MARGIN)
+	local maxY = math.max(EXTRA_INFO_MARGIN, screenSize.Y - size.Y - EXTRA_INFO_MARGIN)
+	pos = Vector2.new(
+		math.clamp(pos.X, EXTRA_INFO_MARGIN, maxX),
+		math.clamp(pos.Y, EXTRA_INFO_MARGIN, maxY)
+	)
+	ExtraInformationFrame.Position = UDim2.fromOffset(math.floor(pos.X + 0.5), math.floor(pos.Y + 0.5))
+end
+
+local function UpdateTextWidth(label: TextLabel, text: string)
+	if not label then return end
+	local bounds = TextService:GetTextSize(
+		text, EXTRA_INFO_TEXT_SIZE, EXTRA_INFO_FONT, Vector2.new(EXTRA_INFO_MAX_TEXT_WIDTH, 1000)
+	)
+	local width = math.clamp(math.ceil(bounds.X), 1, EXTRA_INFO_MAX_TEXT_WIDTH)
+	label.Size = UDim2.new(0, width, 0, 0)
+end
+
+local function WatchTooltipVisibility()
+	StopTooltipWatch()
+	TooltipWatchConnection = RunService.Heartbeat:Connect(function()
+		local frame = CurrentTooltipFrame
+		if not ExtraInformationFrame or not ExtraInformationFrame.Visible or not frame then
+			StopTooltipWatch()
+			return
+		end
+		if not IsFrameVisibleOnScreen(frame) then
+			HideExtraInformation()
+		end
+	end)
+end
+
+local function ShowExtraInformation(frame: GuiObject, isMouse: boolean)
+	if not ExtraInformationFrame or not ExtraInformationLabel or not ExtraInformationShortcut then return end
+	if not IsFrameVisibleOnScreen(frame) then return end
+	local information = frame:GetAttribute("ExtraInformation")
+	if type(information) ~= "string" or information == "" then return end
+	local shortcut = frame:GetAttribute("ExtraShortcut")
+	if type(shortcut) ~= "string" then shortcut = "" end
+	CurrentTooltipFrame = frame
+	TooltipGeneration += 1
+	local generation = TooltipGeneration
+	ExtraInformationLabel.Text = information
+	UpdateTextWidth(ExtraInformationLabel, information)
+	local showShortcut = isMouse and shortcut ~= ""
+	ExtraInformationShortcut.Visible = showShortcut
+	ExtraInformationShortcut.Text = if showShortcut then " " .. shortcut .. " " else ""
+	ExtraInformationFrame.Visible = true
+	PlaceExtraInformation()
+	task.defer(function()
+		if generation ~= TooltipGeneration or CurrentTooltipFrame ~= frame then return end
+		PlaceExtraInformation()
+	end)
+	WatchTooltipVisibility()
+end
+
+local function CancelHover(state)
+	state.Hovering = false
+	state.HoverToken += 1
+end
+
+local function CancelPress(state, hideTooltip: boolean)
+	state.Pressed = false
+	state.PressToken += 1
+	if hideTooltip then
+		HideExtraInformation()
+	end
+end
+
+local function OnInputChanged(input: InputObject)
+	if input.UserInputType ~= Enum.UserInputType.Touch and input.UserInputType ~= Enum.UserInputType.MouseMovement then
+		return
+	end
+	for frame, state in pairs(ButtonStates) do
+		if state.Pressed then
+			local delta = input.Position - state.PressStart
+			if delta.Magnitude >= EXTRA_INFO_DRAG_DISTANCE then
+				CancelPress(state, CurrentTooltipFrame == frame)
+			end
+		end
+	end
+end
+
+local function OnInputEnded(input: InputObject)
+	if input.UserInputType ~= Enum.UserInputType.Touch and input.UserInputType ~= Enum.UserInputType.MouseButton1 then
+		return
+	end
+	for frame, state in pairs(ButtonStates) do
+		if state.Pressed and state.InputType == input.UserInputType then
+			CancelPress(state, CurrentTooltipFrame == frame)
+		end
+	end
+end
+
+ModuleJanitor:AddConnection(UserInputService.InputChanged:Connect(OnInputChanged), nil, {Destruir = true})
+ModuleJanitor:AddConnection(UserInputService.InputEnded:Connect(OnInputEnded), nil, {Destruir = true})
+ModuleJanitor:AddConnection(UserInputService.WindowFocusReleased:Connect(function()
+	for _, state in pairs(ButtonStates) do
+		CancelHover(state)
+		CancelPress(state, false)
+	end
+	HideExtraInformation()
+end), nil, {Destruir = true})
+
+local function RegisterTooltip(frame: GuiObject)
+	if not frame or FrameJanitors[frame] then return end
+	local state = {
+		Hovering = false,
+		HoverToken = 0,
+		Pressed = false,
+		PressShown = false,
+		PressToken = 0,
+		InputType = Enum.UserInputType.None,
+		PressStart = Vector2.zero,
+	}
+	ButtonStates[frame] = state
+
 	local FrameJanitor = Janitor.new()
-	ModuleJanitor:AddJanitor(FrameJanitor,"FrameJanitor",{
-		DestruirTarget = true,
-		Destruir = true,
-	})
-	FrameJanitor:LinkToInstance(Frame,nil,{
+	ModuleJanitor:AddJanitor(FrameJanitor, nil, {DestruirTarget = true, Destruir = true})
+	FrameJanitor:LinkToInstance(frame, nil, {
 		Destruir = true,
 		DestroyInstance = false,
-		DestroyJanitor = true
+		DestroyJanitor = true,
 	})
-	
-	---
+	FrameJanitors[frame] = FrameJanitor
 
-	FrameJanitor:AddConnection(
-		Frame.MouseEnter:Connect(OnMouseEnter),nil,{Destruir = true}
-	)
-	FrameJanitor:AddConnection(
-		Frame.MouseLeave:Connect(function()
-			ActualmenteViendo = nil
-			if ExtraInformationTextlabel then
-				ExtraInformationTextlabel.Visible = false
-			end
-		end),nil,{Destruir = true}
-	)
-	FrameJanitors[Frame] = FrameJanitor
+	FrameJanitor:AddConnection(frame.MouseEnter:Connect(function()
+		if state.Pressed or activeInputType == Enum.UserInputType.Touch then return end
+		state.Hovering = true
+		state.HoverToken += 1
+		local token = state.HoverToken
+		task.delay(EXTRA_INFO_DELAY, function()
+			if state.HoverToken ~= token or not state.Hovering or state.Pressed then return end
+			if not IsFrameVisibleOnScreen(frame) then return end
+			ShowExtraInformation(frame, true)
+		end)
+	end), nil, {Destruir = true})
 
+	FrameJanitor:AddConnection(frame.MouseLeave:Connect(function()
+		CancelHover(state)
+		if CurrentTooltipFrame == frame then
+			HideExtraInformation()
+		end
+	end), nil, {Destruir = true})
+
+	FrameJanitor:AddConnection(frame.InputBegan:Connect(function(input)
+		local inputType = input.UserInputType
+		if inputType ~= Enum.UserInputType.Touch and inputType ~= Enum.UserInputType.MouseButton1 then return end
+		CancelHover(state)
+		HideExtraInformation()
+		state.Pressed = true
+		state.PressShown = false
+		state.InputType = inputType
+		state.PressStart = input.Position
+		state.PressToken += 1
+		local token = state.PressToken
+		local isMouse = inputType == Enum.UserInputType.MouseButton1
+		task.delay(EXTRA_INFO_DELAY, function()
+			if state.PressToken ~= token or not state.Pressed or state.PressShown then return end
+			if not IsFrameVisibleOnScreen(frame) then return end
+			state.PressShown = true
+			ShowExtraInformation(frame, isMouse)
+		end)
+	end), nil, {Destruir = true})
+end
+
+function module.SetExtraInformationMessage(Frame: GuiObject, Information: string, Shortcut: string?)
+	if not Frame then return end
+	Information = Information or ""
+	Frame:SetAttribute("ExtraInformation", Information)
+	if Shortcut ~= nil then
+		Frame:SetAttribute("ExtraShortcut", tostring(Shortcut))
+	else
+		Frame:SetAttribute("ExtraShortcut", nil)
+	end
+	EnsureInit()
+	if not ExtraInformationFrame or not ModuleJanitor then return end
+	RegisterTooltip(Frame)
+end
+
+function module.ConnectActivated(Button: GuiButton, Callback: (...any) -> ()): RBXScriptConnection
+	return Button.Activated:Connect(function(input: InputObject, clickCount: number)
+		local state = ButtonStates[Button]
+		if state and state.PressShown then
+			state.PressShown = false
+			return
+		end
+		Callback(input, clickCount)
+	end)
 end
 
 function module.OpenExtraInformation()
-	if ExtraInformationTextlabel then
-		ExtraInformationTextlabel.Visible = true
+	if ExtraInformationFrame then
+		ExtraInformationFrame.Visible = true
 	end
 end
 function module.CloseExtraInformation()
-	if ExtraInformationTextlabel then
-		ExtraInformationTextlabel.Visible = false
+	HideExtraInformation()
+end
+function module.SetTextToExtraInformation(Text: string)
+	if ExtraInformationLabel then
+		ExtraInformationLabel.Text = Text or ""
+		UpdateTextWidth(ExtraInformationLabel, Text or "")
 	end
 end
-function module.SetTextToExtraInformation(Text:string)
-	if ExtraInformationTextlabel then
-		ExtraInformationTextlabel.Text = Text
-	end
-end
+
 
 --Funcion para obtener en que porcentaje esta el mouse en una barra de progreso
 function module.GetMousePercentageInBar(bar: GuiObject,ScreenGui): number
@@ -2986,9 +3629,13 @@ function module.DestroyAll()
 	lastMousePosition = Vector2.zero
 	Ids = {}
 	FrameJanitors = {}
-	ActualmenteViendo = nil
-	ExtraInformationJanitor = nil
-	ExtraInformationTextlabel = nil
+	HideExtraInformation()
+	StopTooltipWatch()
+	ButtonStates = {}
+	TooltipGeneration += 1
+	ExtraInformationFrame = nil
+	ExtraInformationLabel = nil
+	ExtraInformationShortcut = nil
 	ExampleResizerButton = nil
 	ScreenGui = nil
 	if ModuleJanitor then
@@ -3000,10 +3647,10 @@ end
 
 return module
 end
-packed__.modules[83] = function(...)
-local script = packed__.instances[83]
+packed__.modules[97] = function(...)
+local script = packed__.instances[97]
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local AllDataShared = require(packed__.instances[84])
+local AllDataShared = require(packed__.instances[98])
 local GlobalJanitor = AllDataShared.GlobalJanitor
 
 local function GetExample<T>(Example:T & GuiObject):T
@@ -3014,16 +3661,16 @@ end
 
 return GetExample
 end
-packed__.modules[84] = function(...)
-local script = packed__.instances[84]
+packed__.modules[98] = function(...)
+local script = packed__.instances[98]
 local module = {}
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Janitor = require(packed__.instances[85])
-local WaitPerWorking = require(packed__.instances[99])
-local WaitPerTime = require(packed__.instances[100])
-local SchedulerSystem = require(packed__.instances[101])
-local NetworkController = require(packed__.instances[102])
+local Janitor = require(packed__.instances[99])
+local WaitPerWorking = require(packed__.instances[113])
+local WaitPerTime = require(packed__.instances[114])
+local SchedulerSystem = require(packed__.instances[115])
+local NetworkController = require(packed__.instances[116])
 local RunService = game:GetService("RunService")
 local Stats = game:GetService("Stats")
 local CoreGui = game:GetService("CoreGui")
@@ -3101,8 +3748,8 @@ end
 return module
 
 end
-packed__.modules[85] = function(...)
-local script = packed__.instances[85]
+packed__.modules[99] = function(...)
+local script = packed__.instances[99]
 local module = {}
 local JanitorObj = {}
 
@@ -3114,10 +3761,10 @@ local table_clear = table.clear
 local insert = table.insert
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local UniqueIdCreator = require(packed__.instances[87])
-local TableModule = require(packed__.instances[88])
+local UniqueIdCreator = require(packed__.instances[101])
+local TableModule = require(packed__.instances[102])
 
-local WaitPerWorking = require(packed__.instances[99])
+local WaitPerWorking = require(packed__.instances[113])
 
 local function Execute(Task,obj)
 	local ok,err = xpcall(function()
@@ -3500,15 +4147,15 @@ end
 
 return module
 end
-packed__.modules[86] = function(...)
-local script = packed__.instances[86]
+packed__.modules[100] = function(...)
+local script = packed__.instances[100]
 local module = {}
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local DataSaver = require(packed__.instances[96])
-local TableModule = require(packed__.instances[88])
-local Janitor = require(packed__.instances[85])
-local UIFuncs = require(packed__.instances[78])
+local DataSaver = require(packed__.instances[110])
+local TableModule = require(packed__.instances[102])
+local Janitor = require(packed__.instances[99])
+local UIFuncs = require(packed__.instances[85])
 
 local data = DataSaver.GetFunctionsWithID("FramesData")
 local Cache = {}
@@ -3569,7 +4216,7 @@ local function Load(ID:string,Frame:GuiObject,PropertyToSave:{string})
 	end)
 end
 
-local AllDataShared = require(packed__.instances[84])
+local AllDataShared = require(packed__.instances[98])
 local GlobalJanitor = AllDataShared.GlobalJanitor
 
 local IdsUsed = {}
@@ -3608,8 +4255,8 @@ end
 return module
 
 end
-packed__.modules[87] = function(...)
-local script = packed__.instances[87]
+packed__.modules[101] = function(...)
+local script = packed__.instances[101]
 
 
 local module = {}
@@ -3629,8 +4276,8 @@ return module
 
 
 end
-packed__.modules[88] = function(...)
-local script = packed__.instances[88]
+packed__.modules[102] = function(...)
+local script = packed__.instances[102]
 
 local module = {}
 
@@ -3712,8 +4359,8 @@ end
 return module
 
 end
-packed__.modules[89] = function(...)
-local script = packed__.instances[89]
+packed__.modules[103] = function(...)
+local script = packed__.instances[103]
 return function(self:Instance,Names:{string})
 	
 	local FinalElement = self
@@ -3731,8 +4378,8 @@ return function(self:Instance,Names:{string})
 	
 end	
 end
-packed__.modules[90] = function(...)
-local script = packed__.instances[90]
+packed__.modules[104] = function(...)
+local script = packed__.instances[104]
 -- Descripcion: Iconos de interfaz 48x48 como mascaras alfa blancas (se tinen en Roblox).
 -- Descripcion: Cada valor es base64 de un RLE de bytes alfa en pares (longitud 1-255, valor), en orden fila a fila.
 -- Descripcion: Al decodificar cada entrada se obtienen 2304 bytes alfa (48x48); uso: pintar con ImageColor3.
@@ -3810,13 +4457,13 @@ return {
 }
 
 end
-packed__.modules[91] = function(...)
-local script = packed__.instances[91]
+packed__.modules[105] = function(...)
+local script = packed__.instances[105]
 local module = {}
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Janitor = require(packed__.instances[85])
-local AllDataShared = require(packed__.instances[84])
+local Janitor = require(packed__.instances[99])
+local AllDataShared = require(packed__.instances[98])
 local GlobalJanitor = AllDataShared.GlobalJanitor
 
 local EventsContainers = script.Events
@@ -3873,8 +4520,8 @@ end
 return module
 
 end
-packed__.modules[96] = function(...)
-local script = packed__.instances[96]
+packed__.modules[110] = function(...)
+local script = packed__.instances[110]
 -- Description: Local data storage for MapStealer (chunked files).
 -- Deferred loading with SafeModeConfig; in safe mode it never touches files.
 -- Exposes JSON copy/import to transfer data between sessions.
@@ -3882,12 +4529,12 @@ local DataID = tostring(script.DataID.Value)
 
 local HttpService = game:GetService("HttpService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Notification = require(packed__.instances[103])
-local SchedulerSystem = require(packed__.instances[101])
-local AllDataShared = require(packed__.instances[84])
+local Notification = require(packed__.instances[117])
+local SchedulerSystem = require(packed__.instances[115])
+local AllDataShared = require(packed__.instances[98])
 local GlobalJanitor = AllDataShared.GlobalJanitor
 local GlobalSchedulerWaitPerWorking = AllDataShared.GlobalSchedulerWaitPerWorking
-local SafeModeConfig = require(packed__.instances[121])
+local SafeModeConfig = require(packed__.instances[135])
 
 local DataScheduler
 DataScheduler = SchedulerSystem.new({
@@ -3895,7 +4542,7 @@ DataScheduler = SchedulerSystem.new({
 })
 
 local module = {}
-local JsonEncoder = require(packed__.instances[122])
+local JsonEncoder = require(packed__.instances[136])
 
 local CanSave = true
 if 
@@ -4302,10 +4949,10 @@ end
 return module
 
 end
-packed__.modules[98] = function(...)
-local script = packed__.instances[98]
+packed__.modules[112] = function(...)
+local script = packed__.instances[112]
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Bindables = require(packed__.instances[91])
+local Bindables = require(packed__.instances[105])
 
 local Bindable = Bindables.CreateAndGetEvent("CustomConsoleFuncs")
 
@@ -4410,8 +5057,8 @@ module.Print(false,"All messages will be printed in the console!")
 
 return module
 end
-packed__.modules[99] = function(...)
-local script = packed__.instances[99]
+packed__.modules[113] = function(...)
+local script = packed__.instances[113]
 local RunService = game:GetService("RunService")
 
 local CyclicWait = {}
@@ -4476,8 +5123,8 @@ end
 
 return CyclicWait :: WaitObject
 end
-packed__.modules[100] = function(...)
-local script = packed__.instances[100]
+packed__.modules[114] = function(...)
+local script = packed__.instances[114]
 local CyclicWait = {}
 CyclicWait.__index = CyclicWait
 
@@ -4509,15 +5156,15 @@ end
 
 return CyclicWait
 end
-packed__.modules[101] = function(...)
-local script = packed__.instances[101]
+packed__.modules[115] = function(...)
+local script = packed__.instances[115]
 
 local Scheduler = {}
 Scheduler.__index = Scheduler
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Janitor = require(packed__.instances[85])
-local WaitForAll = require(packed__.instances[123])
+local Janitor = require(packed__.instances[99])
+local WaitForAll = require(packed__.instances[137])
 
 -- ===========================
 -- TYPE DEFINITIONS
@@ -4846,7 +5493,7 @@ end
 --[[
     Si el scheduler esta ejecutando tareas esperara hasta que termine, en contrario caso continua al instante
 ]]
-local variableToString = require(packed__.instances[124])
+local variableToString = require(packed__.instances[138])
 function Scheduler.WaitForFinish(self: Scheduler)
 	if self.Janitor:IsDestroyed() then return end
 	while self.Running do
@@ -4882,8 +5529,8 @@ end
 
 return Scheduler :: Scheduler
 end
-packed__.modules[102] = function(...)
-local script = packed__.instances[102]
+packed__.modules[116] = function(...)
+local script = packed__.instances[116]
 -- Description: Client-side remote controller with queue, bounded concurrency and adaptive pacing.
 --[[
 	NetworkController (client only; drop-in replacement for SchedulerSystem on remotes)
@@ -5597,17 +6244,17 @@ end
 
 return NetworkController
 end
-packed__.modules[103] = function(...)
-local script = packed__.instances[103]
+packed__.modules[117] = function(...)
+local script = packed__.instances[117]
 local module = {}
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local GetExampleFunc = require(packed__.instances[83])
-local Janitor = require(packed__.instances[85])
-local SoundModule = require(packed__.instances[125])
-local AllDataShared = require(packed__.instances[84])
+local GetExampleFunc = require(packed__.instances[97])
+local Janitor = require(packed__.instances[99])
+local SoundModule = require(packed__.instances[139])
+local AllDataShared = require(packed__.instances[98])
 local GlobalJanitor = AllDataShared.GlobalJanitor
-local Bindables = require(packed__.instances[91])
+local Bindables = require(packed__.instances[105])
 
 local NotificationScreenGui = script.NotificationScreenGui
 local NotificationContainer = NotificationScreenGui.NotificationContainer
@@ -5615,7 +6262,7 @@ local NotificationExample = GetExampleFunc(NotificationContainer.NotificationExa
 GlobalJanitor:AddInstance(NotificationScreenGui,nil,{Destruir = true})
 NotificationScreenGui.Parent = AllDataShared.PlayerGui
 
-local UniqueIdCreator = require(packed__.instances[87])
+local UniqueIdCreator = require(packed__.instances[101])
 
 module.OnNotify = Bindables.GetBindableEvent("Notify")
 
@@ -5680,8 +6327,8 @@ end
 return module
 
 end
-packed__.modules[121] = function(...)
-local script = packed__.instances[121]
+packed__.modules[135] = function(...)
+local script = packed__.instances[135]
 -- Description: Shared state of the MapStealer safe data saving mode.
 -- Enabled = data only in memory; Deferred = DataSaver does not read files yet.
 -- No dependencies; required by DataSaver, MapStealer and SafeModeUI.
@@ -5694,14 +6341,14 @@ module.Deferred = false
 return module
 
 end
-packed__.modules[122] = function(...)
-local script = packed__.instances[122]
+packed__.modules[136] = function(...)
+local script = packed__.instances[136]
 local HttpService = game:GetService("HttpService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Notification = require(packed__.instances[103])
-local SchedulerSystem = require(packed__.instances[101])
-local AllDataShared = require(packed__.instances[84])
-local WaitPerWorking = require(packed__.instances[99])
+local Notification = require(packed__.instances[117])
+local SchedulerSystem = require(packed__.instances[115])
+local AllDataShared = require(packed__.instances[98])
+local WaitPerWorking = require(packed__.instances[113])
 local GlobalJanitor = AllDataShared.GlobalJanitor
 local waitobj = WaitPerWorking.new(0.005)
 
@@ -5989,8 +6636,8 @@ module.Deserialize = DeserializeValue
 return module
 
 end
-packed__.modules[123] = function(...)
-local script = packed__.instances[123]
+packed__.modules[137] = function(...)
+local script = packed__.instances[137]
 local WaitForAll = {}
 WaitForAll.__index = WaitForAll
 
@@ -6070,8 +6717,8 @@ end
 
 return WaitForAll
 end
-packed__.modules[124] = function(...)
-local script = packed__.instances[124]
+packed__.modules[138] = function(...)
+local script = packed__.instances[138]
 
 local function NumberToString(Number)
 	if Number == math.huge then return "math.huge" end
@@ -6255,15 +6902,15 @@ end
 
 return PropertyValueToString
 end
-packed__.modules[125] = function(...)
-local script = packed__.instances[125]
+packed__.modules[139] = function(...)
+local script = packed__.instances[139]
 local module = {}
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Janitor = require(packed__.instances[85])
-local AllDataShared = require(packed__.instances[84])
+local Janitor = require(packed__.instances[99])
+local AllDataShared = require(packed__.instances[98])
 local GlobalJanitor = AllDataShared.GlobalJanitor
-local UniqueIdCreator = require(packed__.instances[87])
+local UniqueIdCreator = require(packed__.instances[101])
 
 function module.GetSound(ID)
 	local Sound = Instance.new("Sound")
@@ -6293,23 +6940,17 @@ for _, child in packed__.scripts do
 	end
 end
 print("Iniciando script principal...")
--- Descripcion: Demo de ventanas CreateApplicationUI con niveles, candado, escala y borrado total.
--- Uso: activar StarterPlayerScripts.WindowsDemo; usa las plantillas Templates y BorrarScriptGui.
+-- Descripcion: Demo del menu principal: arranca MainMenu y ofrece el boton "Borrar script".
+-- Uso: activar StarterPlayerScripts.MenuDemo; usa la plantilla hija BorrarScriptGui.
 -- Crea la interfaz al ejecutarse; "Borrar script" elimina ventanas, pantallas, conexiones y estado.
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Players = game:GetService("Players")
-local CreateApplicationUI = require(packed__.instances[22])
-local IconPainter = require(packed__.instances[77])
+local CreateApplicationUI = require(packed__.instances[7])
+local IconPainter = require(packed__.instances[62])
+local MainMenu = require(packed__.instances[63])
 
 local PlayerGui = Players.LocalPlayer:WaitForChild("PlayerGui")
-local templates = script:WaitForChild("Templates")
 local buttonGuiTemplate = script:WaitForChild("BorrarScriptGui")
-
-local function CloneTemplate(templateName: string): Frame
-	local template = templates:FindFirstChild(templateName)
-	assert(template, "Falta la plantilla " .. templateName)
-	return template:Clone()
-end
 
 local function DestroyScreenGuiNamed(name: string)
 	for _, child in ipairs(PlayerGui:GetChildren()) do
@@ -6319,117 +6960,7 @@ local function DestroyScreenGuiNamed(name: string)
 	end
 end
 
-local function ConnectActivated(app, button: GuiButton?, callback: () -> ())
-	if not button then return end
-	app.Janitor:AddConnection(button.Activated:Connect(callback), nil, {Destruir = true})
-end
-
-local rootApp = CreateApplicationUI.new({
-	Title = "Demo",
-	Icon = CreateApplicationUI.Images.Warn,
-	Root = true,
-})
-rootApp.UI.Size = UDim2.new(0, 270, 0, 230)
-rootApp.UI.Position = UDim2.new(0.5, 0, 0.5, 0)
-rootApp.UI.AnchorPoint = Vector2.new(0.5, 0.5)
-rootApp.UI.Visible = true
-
-local rootContent = CloneTemplate("RootContent")
-rootApp:AddTab({TabName = "Inicio"}):PutUI(rootContent)
-
-local appA = CreateApplicationUI.new({
-	Title = "A",
-	Icon = CreateApplicationUI.Images.Notification,
-	ParentApp = rootApp,
-	LockMode = "Button",
-})
-appA.UI.Size = UDim2.new(0, 270, 0, 190)
-appA.UI.Position = UDim2.new(0.5, -150, 0.5, -110)
-appA.UI.AnchorPoint = Vector2.new(0.5, 0.5)
-appA.UI.Visible = false
-
-local contentA = CloneTemplate("AContent")
-appA:AddTab({TabName = "A"}):PutUI(contentA)
-
-local PreviousSize = appA.UI.Size
-local IsMinimized = false
-local MinimizeButton = appA:AddTopbarButton({
-	Icon = CreateApplicationUI.Images.Minimize,
-	IconName = "minimize",
-	ExtraText = "Minimizar",
-	Order = 0,
-})
-appA.Janitor:AddConnection(MinimizeButton.Button.Activated:Connect(function()
-	IsMinimized = not IsMinimized
-	if IsMinimized then
-		PreviousSize = appA.UI.Size
-		appA.UI.Size = UDim2.new(appA.UI.Size.X.Scale, appA.UI.Size.X.Offset, 0, 35)
-		appA.UI.Frame.TabsFrame.Visible = false
-	else
-		appA.UI.Size = PreviousSize
-		appA.UI.Frame.TabsFrame.Visible = true
-	end
-end), nil, {Destruir = true})
-
-local CloseButton = appA:AddTopbarButton({
-	Icon = CreateApplicationUI.Images.Close,
-	IconName = "close",
-	ExtraText = "Cerrar",
-	Order = 1,
-})
-appA.Janitor:AddConnection(CloseButton.Button.Activated:Connect(function()
-	appA.UI.Visible = false
-end), nil, {Destruir = true})
-
-local appB = CreateApplicationUI.new({
-	Title = "B",
-	Icon = CreateApplicationUI.Images.Notification,
-	ParentApp = rootApp,
-	LockMode = "Script",
-})
-appB:SetLocked(true)
-appB.UI.Size = UDim2.new(0, 270, 0, 170)
-appB.UI.Position = UDim2.new(0.5, 150, 0.5, -110)
-appB.UI.AnchorPoint = Vector2.new(0.5, 0.5)
-appB.UI.Visible = false
-
-local contentB = CloneTemplate("BContent")
-appB:AddTab({TabName = "B"}):PutUI(contentB)
-
-local appA1 = CreateApplicationUI.new({
-	Title = "A1",
-	Icon = CreateApplicationUI.Images.Warn,
-	ParentApp = appA,
-})
-appA1.UI.Size = UDim2.new(0, 240, 0, 160)
-appA1.UI.Position = UDim2.new(0.5, 0, 0.5, 90)
-appA1.UI.AnchorPoint = Vector2.new(0.5, 0.5)
-appA1.UI.Visible = false
-
-local contentA1 = CloneTemplate("A1Content")
-appA1:AddTab({TabName = "A1"}):PutUI(contentA1)
-
-ConnectActivated(rootApp, rootContent:FindFirstChild("ButtonA"), function()
-	appA.UI.Visible = true
-end)
-ConnectActivated(rootApp, rootContent:FindFirstChild("ButtonB"), function()
-	appB.UI.Visible = true
-end)
-ConnectActivated(rootApp, rootContent:FindFirstChild("ButtonScale50"), function()
-	CreateApplicationUI.SetScale(50)
-end)
-ConnectActivated(rootApp, rootContent:FindFirstChild("ButtonScale100"), function()
-	CreateApplicationUI.SetScale(100)
-end)
-ConnectActivated(rootApp, rootContent:FindFirstChild("ButtonScale150"), function()
-	CreateApplicationUI.SetScale(150)
-end)
-ConnectActivated(rootApp, rootContent:FindFirstChild("ButtonScale200"), function()
-	CreateApplicationUI.SetScale(200)
-end)
-ConnectActivated(appA, contentA:FindFirstChild("ButtonA1"), function()
-	appA1.UI.Visible = true
-end)
+MainMenu.Start()
 
 DestroyScreenGuiNamed(buttonGuiTemplate.Name)
 local buttonGui = buttonGuiTemplate:Clone()
@@ -6448,7 +6979,10 @@ local IsCleaned = false
 deleteButton.Activated:Connect(function()
 	if IsCleaned then return end
 	IsCleaned = true
+	MainMenu.Destroy()
 	CreateApplicationUI.DestroyAll()
+	-- Pantalla que crea Notification al cargar UIFuncs/DataSaver.
+	DestroyScreenGuiNamed("NotificationScreenGui")
 	if buttonGui.Parent then
 		buttonGui:Destroy()
 	end
